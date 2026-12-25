@@ -1,8 +1,8 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, noarchive"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#104e45">
 <meta name="description" content="巴厘岛 6 天 5 晚，佩尼达岛悬崖日出和罗威纳海豚之旅。查看逐日地图、酒店实景和两人旅行总预算。">
-<meta property="og:title" content="巴厘岛，选一个清晨 · 六天五晚">
-<meta property="og:description" content="佩尼达悬崖日出，还是罗威纳海景树屋？看实景，挑房型，一起算两人总预算。">
+<meta property="og:title" content="巴厘岛，三个玩法 · 六天五晚">
+<meta property="og:description" content="佩尼达悬崖日出、罗威纳看海豚，或两地都去。看实景，挑房型，一起算两人总预算。">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://benxuchn.github.io/bali-trip-guide/images/raja21.jpg">
 <title>巴厘岛六天五晚 · 悬崖日出与海豚清晨</title>
@@ -40,12 +40,22 @@ html{scroll-padding-top:25px}body{padding-bottom:38px}#hotels{margin:30px 0}#hot
 @media print{.controls,.sheet,.sumrow{break-inside:avoid}#budget{break-before:page}}
 #bar[hidden]{display:none}
 @media(max-width:680px){.sumrow article p span{display:block}.sumrow p{line-height:1.55}.sumrow article .ready{font-size:11px}.sumrow article .ready b{display:block;font-size:15px}}
+#plans,.sumrow,.routefees,#summarycost,#roomtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#plans button{padding:14px}#plans button strong{font-size:18px}#plans button>span:not(.planPrice){font-size:13px}#plans button[aria-pressed=true]:last-child,#roomtabs button[aria-pressed=true]:last-child,.sumrow article:nth-child(3),#summarycost>.card:nth-child(3){background:#243e64;color:#fff;border-color:#243e64}
+#roomtabs{margin:18px 0 10px}#roomtabs button{padding:10px 4px;font-weight:700;font-size:14px}
+#summarycost .card{padding:16px}#summarycost .card>div>div{font-size:13px}#summarycost strong{font-size:24px;margin-left:8px}
+#triptable th:first-child{width:32%}#triptable th:last-child,#triptable td:last-child{background:#dfeaf64c;color:#203e65}
+#group5,#group8{display:block}#group5 article,#group8 article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#bar{font-size:13px}#comboRooms[hidden],#oldRooms[hidden]{display:none}
+@media(max-width:990px){#plans button{padding:10px}#plans button strong{font-size:16px}.sumrow article{padding:14px}#summarycost strong{display:block;margin:0}.sumrow p span{display:block}.sumrow .ready b{display:block}#summarycost>.card>div>div{font-size:12px}.routefees{grid-template-columns:1fr}}
+@media(max-width:760px){#plans{grid-template-columns:1fr;gap:7px}#plans button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 4px;padding:9px 12px}#plans button i{grid-column:1/3;font-size:11px}#plans button .planPrice{grid-row:2;grid-column:2;margin:0;font-size:14px}#plans button>span:not(.planPrice){grid-column:1/3;margin:0;font-size:12px}#summarycost{grid-template-columns:1fr}#summarycost strong{display:inline;margin-left:10px;font-size:20px}#summarycost .card{padding:12px 14px}#summarycost>.card>div>div{font-size:14px}#group5 article,#group8 article{display:flex}.sumrow{gap:5px}.sumrow article{padding:11px 8px;border-radius:12px}.sumrow article>div:first-of-type{font-size:clamp(17px,5.45vw,27px)}.sumrow article h3{font-size:12px}.sumrow p{font-size:11px}.sumrow article .ready{font-size:10px}.sumrow article .ready b{font-size:13px}.colorbar{height:6px;margin:9px 0}#triptable th,#triptable td{padding:10px 6px;font-size:12.5px}#triptable th:first-child{width:33%}#triptable tfoot td,#triptable tfoot th{font-size:13px}#triptable i{width:6px;height:6px;margin-right:4px}#roomtabs{gap:5px}#roomtabs button{font-size:12px}#bar{font-size:12px;padding:10px 13px}.delta{font-size:13px}}
+@media(max-width:375px){.sumrow article{padding:10px 6px}.sumrow article h3{font-size:11px}.sumrow article .ready{font-size:10px}#triptable i{display:none}#triptable td,#triptable th{font-size:12px;padding:9px 4px}#bar{font-size:11px}#roomtabs button{font-size:11px}#plans button strong{font-size:14px}#plans button .planPrice{font-size:13px}}
 </style>
 <main>
 <div class="eyebrow">BALI　/　2027.02.09 – 02.14　　2 人 · 1 间 · 5 晚</div>
-<h1>巴厘岛，选一个清晨</h1>
-<p>前三晚都住艾湄湾。第四晚决定你在哪里醒来，最后一晚回到巴厘岛本岛。</p>
-<button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>复制当前方案</button><a id="maptop" href="#hotels">看实景选酒店 ↓</a><a href="#budget" id="budgetLink">两人预算明细 ↓</a><div id="notice" aria-live="polite"></div><input id="sharebox" readonly hidden aria-label="分享链接"><div id="plans"><button onclick="pick(0)"><i>A　推荐给想住悬崖木屋的你</i><strong>佩尼达岛 · 海上日出</strong><span>艾湄湾 3 晚 → 佩尼达 1 晚 → 沙努尔 1 晚</span></button><button onclick="pick(1)"><i>B　想看野生海豚就选这条</i><strong>罗威纳 · 树屋与海豚</strong><span>艾湄湾 3 晚 → 罗威纳 1 晚 → 库塔 1 晚</span></button></div>
+<h1>巴厘岛，三个玩法</h1>
+<p>2 月 9 日 10:00 抵达，14 日 15:30 前到机场。选 A 或 B 多留一个完整海边日，选 C 能看海豚，也能住佩尼达岛。</p>
+<button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>复制当前方案</button><a id="maptop" href="#hotels">看实景选酒店 ↓</a><a href="#budget" id="budgetLink">两人预算明细 ↓</a><div id="notice" aria-live="polite"></div><input id="sharebox" readonly hidden aria-label="分享链接"><div id="plans"><button onclick="pick(0)"><i>A　推荐给想住悬崖木屋的你</i><strong>佩尼达岛 · 海上日出</strong><span>艾湄湾 3 晚 → 佩尼达 1 晚 → 沙努尔 1 晚</span></button><button onclick="pick(1)"><i>B　想看野生海豚就选这条</i><strong>罗威纳 · 树屋与海豚</strong><span>艾湄湾 3 晚 → 罗威纳 1 晚 → 库塔 1 晚</span></button><button onclick="pick(2)"><i>C　一次旅行，两地都去</i><strong>看海豚 ＋ 住佩尼达</strong><span>罗威纳 1 晚 → 艾湄湾 2 晚 → 佩尼达 1 晚 → 沙努尔 1 晚</span></button></div>
 <nav id="days" aria-label="按天查看"></nav>
 <div class="layout"><div><div class="card mapcard"><div id="map" class="map"><img src="images/bali-map.png" alt="巴厘岛与佩尼达岛区域底图"><svg id="svg" viewBox="0 0 1400 1200"></svg></div><div class="legend"><span>全程</span><span>当天</span><span class="sea" id="sea">快船</span>区域示意，勿按图导航</div><div class="attrib"><a href="https://www.facebook.com/maps/attribution_terms" target="_blank" rel="noopener">© OpenStreetMap contributors, Map Data Legal Notices</a></div></div><div id="summary"></div></div><section class="card" aria-live="polite"><div id="date" class="eyebrow"></div><h2 id="title"></h2><p id="sub"></p><ul id="rows"></ul></section></div>
 <section id="budget" aria-label="两人旅行费用对比">
@@ -55,10 +65,11 @@ html{scroll-padding-top:25px}body{padding-bottom:38px}#hotels{margin:30px 0}#hot
 <div class="sumrow" aria-live="polite">
 <article><h3>A　佩尼达岛</h3><div id="moneyA"></div><p id="personA"></p><div class="colorbar" id="colorsA"></div><p class="ready" id="readyA"></p></article>
 <article><h3>B　罗威纳</h3><div id="moneyB"></div><p id="personB"></p><div class="colorbar" id="colorsB"></div><p class="ready" id="readyB"></p></article>
+<article><h3>C　两地都去</h3><div id="moneyC"></div><p id="personC"></p><div class="colorbar" id="colorsC"></div><p class="ready" id="readyC"></p></article>
 </div>
 <div class="delta" id="delta"></div>
 <div class="sheet">
-<table id="triptable"><thead><tr><th scope="col">两人费用明细</th><th scope="col">A 佩尼达岛</th><th scope="col">B 罗威纳</th></tr></thead><tbody id="costrows"></tbody><tfoot id="costfoot"></tfoot></table>
+<table id="triptable"><thead><tr><th scope="col">两人费用明细</th><th scope="col">A 佩尼达岛</th><th scope="col">B 罗威纳</th><th scope="col">C 两地</th></tr></thead><tbody id="costrows"></tbody><tfoot id="costfoot"></tfoot></table>
 <p id="mealnote"></p>
 </div>
 <div class="controls">
@@ -66,11 +77,11 @@ html{scroll-padding-top:25px}body{padding-bottom:38px}#hotels{margin:30px 0}#hot
 <div class="choices">
 <label>每人体验潜<select id="diving"><option value="2">2 潜</option><option value="1">1 潜</option><option value="0">不参加</option></select></label>
 <label>餐饮标准<select id="dining"><option value="1">当地餐厅＋海边晚餐</option><option value="0">小店简餐</option><option value="2">度假餐厅为主</option></select></label>
-<label>B 线看海豚<select id="boat"><option value="2">双人包船</option><option value="1">两人拼船</option><option value="0">取消出海</option></select></label>
+<label>B / C 看海豚<select id="boat"><option value="2">双人包船</option><option value="1">两人拼船</option><option value="0">取消出海</option></select></label>
 </div>
 <div class="checks">
 <label><input type="checkbox" id="gear" checked>租两套浮潜装备</label>
-<label><input type="checkbox" id="water">抵达日顺停水宫</label>
+<label><input type="checkbox" id="water">A / B 顺停水宫</label>
 <label><input type="checkbox" id="temple" checked>B 线停水神庙</label>
 <label><input type="checkbox" id="cliff">B 线返程去乌鲁瓦图</label>
 <label><input type="checkbox" id="levy" checked>计入巴厘岛旅游费</label>
@@ -84,13 +95,14 @@ html{scroll-padding-top:25px}body{padding-bottom:38px}#hotels{margin:30px 0}#hot
 <label>备用金比例（%）<input type="number" inputmode="numeric" id="margin" min="0" max="100" value="10"></label>
 <label>A 全程用车总额（元）<input type="number" inputmode="numeric" id="carA" min="0" max="100000" placeholder="自动估算"></label>
 <label>B 全程用车总额（元）<input type="number" inputmode="numeric" id="carB" min="0" max="100000" placeholder="自动估算"></label>
+<label>C 全程用车总额（元）<input type="number" inputmode="numeric" id="carC" min="0" max="100000" placeholder="自动估算"></label>
 </div>
 <p>此处只改费用，逐日行程保留原建议。包车报价请填全程两人合计，含接送机、停靠和岛上用车。填入后不再叠加自动车费，清空即可恢复。备用金仅用于准备资金，不计入预计花费。分享链接会保留上面的金额和选择。</p></details>
 <details><summary>每一段车费、船票和门票怎么算</summary><div id="ledger"></div></details>
 <details class="sources"><summary>报价依据和估算范围 · 2026 年 12 月 25 日</summary>
 <p>住宿按下方所选套餐，其他项目参考公开报价或行程预留。汇率为预算用的整数，非实时结算价。2027 年 2 月车船、门票和餐饮均未锁价。</p>
 <p><b>交通</b>　机场到艾湄湾、北岸直达及罗威纳到库塔参考司机价目。艾湄湾到库桑巴按巴东拜与沙努尔之间估价。沙努尔短驳、加停景点、佩尼达岛内用车按路线预留，非特定司机的承诺价。</p>
-<a href="https://ameddriver.com/transfer-price-list.html">艾湄湾包车</a><a href="https://lovinahiredriver.com/pickup-transfer-2/">罗威纳包车</a><a href="https://www.melalinusapenida.com/blog/nusa-penida-harbour-guide">岛上接送</a><a href="https://tiketwisatabali.com/airport-transfer/">机场接送</a><a href="https://balixride.com/">半日用车</a>
+<a href="https://lovinabalitaxiservice.com/lovina-taxi-transfer/">机场到罗威纳</a><a href="https://ameddriver.com/north-bali-transfer.html">罗威纳到艾湄湾</a><a href="https://balifastferry.com/fastboats/the-angkal-fast-boat">库桑巴船班示例</a><a href="https://www.ticketboat.id/fastboat.php?id=4&amp;lang=en">回沙努尔船班示例</a><a href="https://ameddriver.com/transfer-price-list.html">艾湄湾包车</a><a href="https://lovinahiredriver.com/pickup-transfer-2/">罗威纳包车</a><a href="https://www.melalinusapenida.com/blog/nusa-penida-harbour-guide">岛上接送</a><a href="https://tiketwisatabali.com/airport-transfer/">机场接送</a><a href="https://balixride.com/">半日用车</a>
 <p><b>船票与潜水</b>　按外籍成人普通票、只观赏海豚和初学者体验潜估算，实际班次、出海点与费用需出发前确认。</p>
 <a href="https://sailtix.com/operators/the-angkal">去程快船</a><a href="https://sailtix.com/id/routes/banjar-nyuh-to-sanur-harbor">返程快船</a><a href="https://dolphinsunriselovina.com/dolphin-watching-lovina/">观豚船</a><a href="https://www.amedwhitesanddivers.com/courses/introduction-into-diving/">体验潜报价</a><a href="https://www.bintangdivers.com/snorkeling/">浮潜租具</a>
 <p><b>景点与旅游费</b>　按外籍成人价。佩尼达区域费和各景点费用分别预留，若船票已含区域费，现场避免重复支付。落地签选项仅用于估算，请按各自证件及入境资格选择。</p>
@@ -100,23 +112,34 @@ html{scroll-padding-top:25px}body{padding-bottom:38px}#hotels{margin:30px 0}#hot
 </details></div>
 </section>
 <section id="hotels"><div class="eyebrow">携程查房　/　2026.12.25　·　两位成人，一间房</div>
-<h2>五晚住宿怎么选</h2><p>点击房价换套餐，总预算和未含早餐的餐费会自动更新。照片可点开看大图。前三晚共用，第四晚和第五晚分路线选。</p>
-<div class="pair totals" id="summarycost" aria-label="两人五晚住宿小计"><div class="card"><span>A　佩尼达岛</span><strong id="sum0"></strong><div id="tot0"></div></div><div class="card"><span>B　罗威纳</span><strong id="sum1"></strong><div id="tot1"></div></div></div>
-<p class="note">携程价格含税费，三晚合计按显示均价乘三，可能有尾差。退改时间为酒店当地时间。仅 Onlyou 使用 Airbnb 报价，按 100 日元约 ¥4.1447 换算。余房与价格均为查询时所见，未锁定。</p>
+<h2>五晚住宿怎么选</h2><p>点击房价换套餐，总预算和未含早餐的餐费会自动更新。照片可点开看大图。A、B 共用前三晚。C 全程单独选房，改动不会影响 A、B。</p>
+<div class="pair totals" id="summarycost" aria-label="两人五晚住宿小计"><div class="card"><span>A　佩尼达岛</span><strong id="sum0"></strong><div id="tot0"></div></div><div class="card"><span>B　罗威纳</span><strong id="sum1"></strong><div id="tot1"></div></div><div class="card"><span>C　两地都去</span><strong id="sum2"></strong><div id="tot2"></div></div></div>
+<p class="note">携程价格含税费，连住合计按显示均价乘三，可能有尾差。退改时间为酒店当地时间。仅 Onlyou 使用 Airbnb 报价，按 100 日元约 ¥4.1447 换算。余房与价格均为查询时所见，未锁定。</p>
+<div id="roomtabs"><button onclick="pick(0)">A · 佩尼达</button><button onclick="pick(1)">B · 罗威纳</button><button onclick="pick(2)">C · 两地都去</button></div>
+<div id="comboRooms">
+<nav class="jump"><a href="#cstart">罗威纳</a><a href="#camed">艾湄湾</a><a href="#cisland">佩尼达岛</a><a href="#csanur">沙努尔</a><a href="#budget">预算 ↑</a></nav>
+<h2 id="cstart">2/9 – 10　罗威纳 · 1 晚</h2>
+<p>2 月 9 日的 Samastiti 未显示可订价格。首晚选居布鲁，早起方便，节省下来的预算留给佩尼达。</p>
+<div class="rooms" id="group5"></div>
+<h2 id="camed">2/10 – 12　艾湄湾 · 2 晚</h2><p>连住两晚免去潜水当天搬行李。以下是两晚合计。</p><div class="rooms" id="group6"></div>
+<h2 id="cisland">2/12 – 13　佩尼达岛 · 1 晚</h2><p>东岸看日出或西侧住树屋，选房会同步调整 C 线景点、地图和早餐预算。</p><div class="rooms" id="group7"></div>
+<h2 id="csanur">2/13 – 14　沙努尔 · 1 晚</h2><p>提前一晚回本岛，第二天直接去机场。</p><div class="rooms" id="group8"></div>
+</div>
+<div id="oldRooms">
 <nav class="jump"><a href="#first">前三晚</a><a href="#island">悬崖与竹屋</a><a href="#north">海豚与树屋</a><a href="#last">最后一晚</a><a href="#maptop">路线图</a></nav>
-<h2 id="first">2/9 – 12　艾湄湾 · 两案共住三晚</h2><div class="rooms" id="group0"></div>
+<h2 id="first">2/9 – 12　艾湄湾 · A 和 B 共住三晚</h2><div class="rooms" id="group0"></div>
 <h2 id="island">2/12 – 13　A · 佩尼达岛</h2><p>想早起看钻石沙滩，选东岸海景房。想住竹树屋，选西北侧，把岛上行程换成西线。</p><div class="rooms" id="group1"></div>
 <h2 id="north">2/12 – 13　B · 罗威纳</h2><p>Samastiti 两个房型均显示仅剩一间。更看重可退和含早，可以直接选居布鲁一卧别墅。</p><div class="rooms" id="group2"></div>
-<h2 id="last">2/13 – 14　回本岛 · 最后一晚</h2><div class="pair finalnight"><div><h3>A · 沙努尔</h3><div id="group3"></div></div><div><h3>B · 库塔</h3><div id="group4"></div></div></div>
+<h2 id="last">2/13 – 14　回本岛 · 最后一晚</h2><div class="pair finalnight"><div><h3>A · 沙努尔</h3><div id="group3"></div></div><div><h3>B · 库塔</h3><div id="group4"></div></div></div></div>
 <p class="note">各房型照片取自携程、酒店官网、Cili Travel 或 Airbnb 房源。附图来源逐张标注，官网图仅供比较风格，具体房间、景观和楼层以订单为准。各图片版权归原权利人所有。</p>
 <a id="bar" aria-label="查看两人旅行总预算明细" href="#budget"></a>
 </section><dialog id="view"><div><button onclick="el('view').close()">关闭 ×</button></div><img id="large" alt="房间实景放大图"><footer><button class="arrow" onclick="slide(-1)">‹</button><span id="lgtext"></span><button class="arrow" onclick="slide(1)">›</button></footer></dialog>
 <details open><summary>订房前核对</summary><p>先确认船期与改签条件，再订岛上住宿。去程若停航，考虑改住沙努尔两晚。回程不要订最后一班船。海景房最晚免费取消时间可能早于天气预报能确定的时间。</p><p>罗威纳先问清集合点、船费与天气取消政策。树屋的低价套餐也有取消费用。临下单时复核人数、日期、床宽、税费、房型全名及实际付款条件。</p></details>
-<details><summary>两条路线怎么取舍？</summary>
+<details><summary>三条路线怎么取舍？</summary>
 <p>按区域安排住宿。艾湄湾三晚值得保留，但抵达日和退房日都有转场，真正完整的海边日只有 2 月 10、11 日。</p>
 <p>建议在佩尼达住一晚。想要悬崖和木屋，优先东线。想住竹树屋就换西北侧，精灵坠崖和钻石沙滩别在一晚内都跑。</p>
 <p>罗威纳按两天一晚算。直走北岸能把时间留给木屋和海边。原计划的双子湖和布拉坦湖水神庙是不同的停靠点，南下只保留一站。</p>
-<p><b>如果两个都想要</b>　仅在 2 月 9 日早到且能接受长途车时考虑。落地直达罗威纳住 1 晚，10 日晨看海豚再去艾湄湾住 2 晚，11 日体验潜，12 日佩尼达住 1 晚，13 日回沙努尔住 1 晚。代价是五晚换三次酒店，失去一个完整下水日和改潜窗口。先核对船班及潜后行车路线。</p></details>
+<p><b>如果两个都想要</b>　按 2 月 9 日 10:00 落地设计，选 C。落地直达罗威纳住 1 晚，10 日晨看海豚再去艾湄湾住 2 晚，11 日体验潜，12 日佩尼达住 1 晚，13 日回沙努尔住 1 晚。代价是五晚换三次酒店，失去一个完整下水日和改潜窗口。先核对船班及潜后行车路线。</p></details>
 <details class="sources"><summary>查路线、海况与价格依据</summary>
 <p>房价按 2026 年 12 月 25 日查询，携程链接若重置日期，请手动复选。下方是复核入口，所有时间为巴厘岛当地时间。</p>
 <a href="https://ameddriver.com/airport-transfer.html">机场至艾湄湾</a><a href="https://www.aquamarinebeachvillas.com/getting-here-around">东岸经水宫的路</a><a href="https://www.amedwhitesanddivers.com/courses/introduction-into-diving/">体验潜流程和费用</a><a href="https://dan.org/wp-content/uploads/2020/07/DAN_SmartGuide_Travel_2017_LoRes.pdf#page=9">DAN 潜后出行</a><a href="https://siwalatri.klungkungkab.go.id/?lang=id">库桑巴码头</a><a href="https://sanurharbour.com/timetable/">沙努尔航线参考</a><a href="https://maritim.bmkg.go.id/">BMKG 海况</a><a href="https://ameddriver.com/north-bali-transfer.html">北岸车程</a><a href="https://www.indonesia.travel/id/en/destination/bali-nusa-tenggara/bali/bali---ulun-danu-beratan">布拉坦湖水神庙</a><a href="https://www.chinamoney.com.cn/chinese/ccprnoticecontent/index.html?searchDate=2026-12-24">日元折算</a><a href="https://zh-cn.fx-rate.org/cny/idr">印尼盾折算</a></details>
@@ -126,7 +149,7 @@ html{scroll-padding-top:25px}body{padding-bottom:38px}#hotels{margin:30px 0}#hot
 const el=id=>document.getElementById(id);
 let mode=0,day=0;
 const common=[
-['落地后，直奔 Lipah','当天只把入住当作固定安排。抵达航班时间未知，别先买下午的活动。',[
+['落地后，直奔 Lipah','当天只把入住当作固定安排。预计 10:00 落地，别先买下午的活动。',[
 ['出机场','包车去艾湄湾','从机场上车起先留 3–3.5 小时，遇堵再加。提前把酒店定位发给司机。'],
 ['若早到','沿途可停 Tirta Gangga 水宫','先问司机是否经 Amlapura 走水宫这条路。能在天黑前到酒店、且开放时间充足，再停 45–60 分钟。否则直达。'],
 ['入住后','海边吃饭，确认次日潜水','如果落地晚或休息不够，先用 10 日休息，和潜店改约 11 日。']]],
@@ -181,8 +204,8 @@ const north=[[-8.34,115.61],[-8.27,115.59],[-8.19,115.50],[-8.12,115.35],[-8.108
 const segments=[['ap','am',1,east],['am','ku',4,east.slice(3).reverse()],['ku','sm',4,[],1],['sm','pe',4,[[-8.72,115.60]]],['pe','bn',5,[[-8.75,115.55],[-8.71,115.51]]],['bn','sa',5,[],1],['sa','ap',6,[[-8.714,115.21]]],['am','lo',4,north],['lo','ul',5,[[-8.22,115.1]]],['ul','kt',5,[[-8.45,115.16],[-8.61,115.17]]],['kt','ap',6,[]]];
 function xy([la,ln]){let m=a=>Math.atanh(Math.sin(a*Math.PI/180));return [700+(ln-115.375)*524288/360,600+(m(-8.495)-m(la))*524288/(2*Math.PI)]}
 function draw(){
-let active=mode?[segments[0],...segments.slice(7)]:segments.slice(0,7);
-el('sea').style.display=mode?'none':'flex';el('svg').innerHTML='';
+let active=routeFrame();
+el('sea').style.display=mode===1?'none':'flex';el('svg').innerHTML='';
 document.querySelectorAll('.pin').forEach(n=>n.remove());
 let keys=new Set(),hot=new Set();
 active.sort((a,b)=>(a[2]==day)-(b[2]==day)).forEach(([a,b,d,v,s])=>{
@@ -193,12 +216,12 @@ el('svg').innerHTML+='<polyline stroke-linejoin="round" stroke-linecap="round" f
 if(day===2||day===3)hot.add('am');
 keys.forEach(k=>{let p=places[k],q=xy(p),n=document.createElement('div');if(k==='ap'&&mode)q[0]-=10;n.className='pin '+p[3]+(hot.has(k)?' hot':'');n.style.left=q[0]/14+'%';n.style.top=q[1]/12+'%';n.innerHTML='<em>'+p[2]+'</em>';el('map').append(n)})
 }
-function show(n){day=n;let tabs=['总览','抵达','体验潜','浮潜',mode?'北上':'上岛',mode?'海豚':'回岛','返程'];
+function show(n){day=n;let tabs=mode===2?['总览','北上','海豚','体验潜','上岛','回岛','返程']:['总览','抵达','体验潜','浮潜',mode?'北上':'上岛',mode?'海豚':'回岛','返程'];
 el('days').innerHTML=tabs.map((t,i)=>'<button onclick="show('+i+')" aria-pressed="'+(i===n)+'"><b>'+(i?'2/'+(i+8):'全程')+'</b>'+t+'</button>').join('');
-let [t,s,r]=n?[...common,...ends[mode]][n-1]:[titles[mode],over[mode],[...lines,...tails[mode]].map((a,i)=>['2 / '+(9+i),...a])];
-el('date').textContent=n?'2 月 '+(8+n)+' 日　·　周'+'二三四五六日'[n-1]:'6 天 5 晚　/　两次换酒店';
+let [t,s,r]=mode===2?showCombined(n):n?[...common,...ends[mode]][n-1]:[titles[mode],over[mode],[...lines,...tails[mode]].map((a,i)=>['2 / '+(9+i),...a])];
+el('date').textContent=n?'2 月 '+(8+n)+' 日　·　周'+'二三四五六日'[n-1]:mode===2?'6 天 5 晚　/　三次换酒店':'6 天 5 晚　/　两次换酒店';
 el('title').textContent=t;el('sub').textContent=s;el('rows').innerHTML=r.map(([a,b,c])=>'<li><time>'+a+'</time><h3>'+b+'</h3><p>'+c+'</p></li>').join('');
-el('summary').innerHTML=mode?'<b>选 B 的理由</b>可以从北岸坐车返回南部，不依赖跨海船班。订房前单独确认观豚集合点。':sel[1][0]===4?'<b>西线树屋</b>已按绿竹别墅切换岛上路线。':'<b>东岸木屋</b>把下午和清晨留给悬崖，前一天回本岛。';draw()}
+el('summary').innerHTML=mode===2?'<b>C 线多换一次酒店，换来两个清晨</b>罗威纳看海豚后往东住两晚，潜水后再坐船。没有补潜日，若天气不佳优先保留返程缓冲。<br><a href="#hotels">选 C 线住宿 ↓</a>　<a href="#budget">查看三线预算 ↓</a>':mode?'<b>选 B 的理由</b>可以从北岸坐车返回南部，不依赖跨海船班。订房前单独确认观豚集合点。':sel[1][0]===4?'<b>西线树屋</b>已按绿竹别墅切换岛上路线。':'<b>东岸木屋</b>把下午和清晨留给悬崖，前一天回本岛。';draw()}
 const assets={"coral": "images/coral.webp", "tree": "images/tree.webp", "cili8": "images/cili8.jpg", "jubu2": "images/jubu2.webp", "raja": "images/raja.webp", "vien": "images/vien.webp", "joglo4": "images/joglo4.jpg", "raja21": "images/raja21.jpg", "only5": "images/only5.jpg", "bint": "images/bint.webp", "rajap": "images/rajap.webp", "tphoto22": "images/tphoto22.jpg", "tphoto25": "images/tphoto25.jpg", "joglo": "images/joglo.webp", "nest24": "images/nest24.jpg", "jubu": "images/jubu.webp", "sans": "images/sans.webp", "joglo10": "images/joglo10.jpg", "cili3": "images/cili3.jpg", "vienna1": "images/vienna1.jpg", "nest8": "images/nest8.jpg", "raja23": "images/raja23.jpg", "joglo8": "images/joglo8.jpg", "vienp": "images/vienp.webp", "raja22": "images/raja22.jpg", "san": "images/san.webp", "tphoto20": "images/tphoto20.jpg", "only6": "images/only6.jpg", "only9": "images/only9.jpg", "nest16": "images/nest16.jpg", "nest": "images/nest.webp"};
 const data=[
 ['珊瑚景别墅酒店','Coral View Villas',1713434,0,'一卧室简易别墅 · 54㎡','双人床仅 1.31 米。喜欢花园独栋感可以选，介意床宽先确认。携程显示房量紧张。',[['coral','携程 · 一卧室简易别墅'],['cili8','Cili Travel · 酒店小屋外观参考'],['cili3','Cili Travel · 酒店园景']],[[1326,'双早 · 2/5 23:59 前免费取消','¥442 / 晚']],'https://cilitravel.com/hotels/coral-view-villas'],
@@ -212,8 +235,65 @@ const data=[
 ['佩尼达海景酒店','Peneeda View Beach Hotel',685472,3,'私人简易别墅 / 标准房','在巴厘岛本岛沙努尔，酒店中文名容易误导。私人简易别墅 25㎡ 剩 2 间，标准房 20㎡ 剩 1 间，两者床宽均为 1.51 米。',[['san','携程 · 私人简易别墅'],['sans','携程 · 标准房']],[[494,'标准房 · 无早 · 2/11 23:59 前免费取消'],[567,'私人简易别墅 · 无早 · 2/11 23:59 前免费取消']],'https://peneedaviewhotel.com/'],
 ['宾唐巴厘岛度假村','Bintang Bali Resort',685249,4,'豪华房 · 36㎡','一张特大床或双床。加 ¥42 可含双早。这两档均注明不适用于印度客人，入住资格及床型按订单核对。',[['bint','携程 · 豪华房']],[[400,'双早 · 不可取消'],[358,'无早 · 不可取消']],'https://booking.bintang-bali-hotel.com/en/offers?adults=2&checkin=2027-02-13&checkout=2027-02-14&children=0&hotel=BBRH']
 ];
-const dates=[['09','12'],['12','13'],['12','13'],['13','14'],['13','14']];
-let sel=[[0,0],[3,0],[5,0],[8,0],[9,0]], pos={}, focused=0;
+function duplicateRoom(source,group,overrides={}){
+ const row=JSON.parse(JSON.stringify(data[source]));row[3]=group;
+ for(const [key,value] of Object.entries(overrides))row[key]=value;
+ data.push(row)
+}
+duplicateRoom(7,5,{5:'2 月 9 日入住。别墅有 1.81 米特大床，携程查到剩 1 间，双人房床宽 1.31 米。清晨出海，建议约好回来吃早饭。',7:[[418,'一卧别墅 · 双早 · 2/5 23:59 前免费取消'],[262,'双人房 50㎡ · 双早 · 2/5 23:59 前免费取消']]});
+duplicateRoom(1,6,{4:'海景高级间 / 海景间 · 25㎡',5:'2 月 10 日起连住两晚。首选含双早可退的海景高级间，需等确认，最长 12 小时。普通海景间不可退价查询时余 1 间。',6:[data[1][6][1],data[1][6][0],data[1][6][2]],7:[[890,'海景高级间 · 双早 · 2/8 23:59 前免费取消','¥445 / 晚'],[608,'海景间 · 双早 · 不可取消','¥304 / 晚']]});
+duplicateRoom(0,6,{5:'2 月 10 日起连住两晚。1.31 米双人床，喜欢花园小屋又能接受床宽再选。',7:[[882,'双早 · 2/6 23:59 前免费取消','¥441 / 晚']]});
+duplicateRoom(3,7);duplicateRoom(4,7);duplicateRoom(8,8);
+const dates=[['09','12'],['12','13'],['12','13'],['13','14'],['13','14'],['09','10'],['10','12'],['12','13'],['13','14']];
+let sel=[[0,0],[3,0],[5,0],[8,0],[9,0],[10,0],[11,0],[13,0],[15,0]], pos={}, focused=0;
+// C has its own hotel picks. The last two nights use A's rates for the same dates.
+const roomGroups=[[0,1,3],[0,2,4],[5,6,7,8]],nightCounts=[3,1,1,1,1,1,2,1,1];
+function roomRefs(i){return roomGroups[i].map(g=>sel[g])}
+function shortRoom(g){
+ const [k,j]=sel[g];
+ return ({0:'珊瑚景 · 一卧别墅',1:j?'维也纳 · 海景高级间':'维也纳 · 海景间',2:'Onlyou · 私泳池',3:['拉贾利马 · 海景阳台','拉贾利马 · 海景阳台','拉贾利马 · 高级平房','拉贾利马 · 露台房'][j],4:'绿竹 · 全景树屋',5:'罗威纳 · 泳池树屋',6:'罗威纳 · 全景村舍',7:j?'居布鲁 · 双人房':'居布鲁 · 一卧别墅',8:j?'沙努尔 · 私人别墅':'沙努尔 · 标准房',9:'宾唐 · 豪华房',10:j?'居布鲁 · 双人房':'居布鲁 · 一卧别墅',11:j?'维也纳 · 海景间':'维也纳 · 海景高级间',12:'珊瑚景 · 一卧别墅',13:['拉贾利马 · 海景阳台','拉贾利马 · 海景阳台','拉贾利马 · 高级平房','拉贾利马 · 露台房'][j],14:'绿竹 · 全景树屋',15:j?'沙努尔 · 私人别墅':'沙努尔 · 标准房'})[k]
+}
+function combinedDays(){
+ const west=sel[7][0]===14;
+ const board=west?'到港后前往西北侧绿竹别墅。若天色和路况合适，再去精灵坠崖观景台。':'包车到东岸拉贾利马，预留约 1 小时。先入住，再步行去千岛观景点和树屋外景。';
+ return [
+ ['10:00 落地，先去罗威纳','先走全程最长的一段陆路，让第二天可以在北岸直接上船。',[
+ ['10:00','抵达 DPS 机场','预留入境、取行李和找司机的时间。按实际出关时间联系接机车。'],
+ ['约 11:30','包车直达罗威纳','给车程、午餐和休息留 4–5 小时。途中经过山区，今天不专门停水神庙，也不绕去东部水宫。'],
+ ['约 16:00','入住'+shortRoom(5),'提前约好次日观豚船，核实集合点、救生衣和海况取消规则。确认酒店早餐能否在回岸后供应。若航班延误先取消沿途停留。']]],
+ ['海豚日出，沿北岸去艾湄湾','看完海豚只换一次住处，不在这一天赶跨海快船。',[
+ ['05:30','前往约定的海滩','计划 06:00 左右出海约两小时，按船家和海况调整。选择保持距离、不围追的船。风浪大就取消，野生动物不保证出现。'],
+ ['约 09:30','早餐退房 → 沿北岸往东','回酒店吃早餐、取行李。约 2.5–3 小时车程，午餐另留时间。下午入住'+shortRoom(6)+'，连住两晚。'],
+ ['下午','Lipah 海边休息','海况和体力都好再短时浮潜。确认明天的潜店接送，提前完成线上学习。']]],
+ ['留一整天给艾湄湾体验潜','这是 C 线唯一完整的潜水日。若停潜就改岸上休息，不挪到第二天赶船之前。',[
+ ['约 08:00','潜店接送，先练习再下水','提前确认健康要求与教学语言。计划两次体验潜，第二潜看教练判断和身体状态。'],
+ ['约 14:00','回酒店，记下最后出水时间','把明早去库桑巴的行车路线、最高海拔和返程航班告知潜店，遵循教练与潜水电脑限制。潜后不安排上山游览。'],
+ ['傍晚','确认去、回两程天气和码头','核对船票、行李额度和岛上司机。若预报回程有明显停航风险，放弃上岛，改住沙努尔两晚。']]],
+ ['从库桑巴上岛，住'+(west?'竹树屋':'悬崖木屋'),'目标为中午至午后早段的船。天气、报到和潜后出行要求优先。',[
+ ['约 08:30','艾湄湾退房 → Kusamba','确认满足潜后出行要求再上车。陆路先留 2.5–3 小时，至少提前 45–60 分钟到船司指定的码头。'],
+ ['约 13:45','Kampung Kusamba → Sampalan','13:45 是公开时刻表示例，按实际船票倒推接送。快船及上下船先留 45 分钟，去程若停航就直接去沙努尔。'],
+ ['下午','入住'+shortRoom(7),board+' 到得晚就留在酒店，别跨岛赶景点。']]],
+ [west?'在树屋吃早餐，提前回本岛':'看钻石沙滩晨景，提前回本岛','不赌末班船，给 14 日的返程留出一晚缓冲。',[
+ ['清晨',west?'露台早餐和泳池':'酒店看日出，去钻石沙滩崖顶',west?'昨天下午若没去精灵坠崖，今天也不硬赶，按船票出发。':'天亮后走去观景点，天气不好就留在酒店吃早餐。不安排下崖游泳。'],
+ ['约 09:30','退房，乘车去 Banjar Nyuh','按 13:00 左右回 Sanur 的非末班快船规划，陆路加报到留足 2.5–3 小时。具体以船票为准。'],
+ ['下午','入住'+shortRoom(8),'下船后短途接送至沙努尔酒店，海边晚餐。若停航，按港方通知改最早可行班次，及时联系酒店与航司。']]],
+ ends[0][2]];
+}
+function showCombined(n){
+ const west=sel[7][0]===14;
+ const items=[['机场 → 罗威纳','10:00 落地，下午入住'+shortRoom(5)+'。'],['清晨看海豚 → 艾湄湾','回岸吃早饭，沿北岸到'+shortRoom(6)+'，住两晚。'],['艾湄湾体验潜','只留潜水和休息。跟潜店核对明天的行车路线。'],['库桑巴 → 佩尼达岛','住'+shortRoom(7)+'。'+(west?'只玩西线。':'看千岛与树屋外景。')],[west?'树屋 → 沙努尔':'钻石沙滩 → 沙努尔','搭非末班船回本岛，住'+shortRoom(8)+'。'],['沙努尔 → 机场','海边早餐，按计划 15:30 前到机场。']];
+ return n?combinedDays()[n-1]:['C · 看海豚，也住佩尼达','2 月 9 日 10:00 落地，先往北，再沿海向东。两次出海相隔两天，避免看完海豚就赶快船。',items.map((a,i)=>['2 / '+(9+i),...a])]
+}
+function routeFrame(){
+ const c=mode===2,west=sel[c?7:1][0]===(c?14:4);
+ places.am[2]='艾湄湾 · '+(c?'2':'3')+' 晚';
+ places.lo[2]=c?'罗威纳 · 1 晚':'罗威纳';
+ places.pe=west?[-8.702,115.50,'绿竹别墅','br']:[-8.775,115.623,'佩尼达 · 东岸','b'];
+ segments[3][3]=west?[]:[[-8.72,115.60]];segments[4][3]=west?[]:[[-8.75,115.55],[-8.71,115.51]];
+ if(c)return [['ap','lo',1,[[-8.61,115.17],[-8.45,115.16],[-8.275,115.166],[-8.22,115.10]]],['lo','am',2,[...north].reverse()],...segments.slice(1,7)];
+ return mode===1?[segments[0],...segments.slice(7)]:segments.slice(0,7)
+}
+
 function page(i){let d=data[i], [a,b]=dates[d[3]];return d[2]?'https://hotels.ctrip.com/hotels/'+d[2]+'.html?checkIn=2027-02-'+a+'&checkOut=2027-02-'+b+'&adult=2':d[8]}
 function panel(i){
  let [name,en,id,g,room,desc,pics,plans,link]=data[i];
@@ -223,15 +303,20 @@ function photo(i,j){pos[i]=j;let card=el('room'+i), [key,text]=data[i][6][j];car
 function zoom(i){focused=i;let [key,cap]=data[i][6][pos[i]];el('large').src=assets[key];el('lgtext').textContent=data[i][0]+'　/　'+cap;el('view').querySelectorAll('.arrow').forEach(x=>x.hidden=data[i][6].length<2);if(!el('view').open)el('view').showModal()}
 function slide(d){let n=data[focused][6].length;photo(focused,(pos[focused]+d+n)%n);zoom(focused)}
 el('view').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')slide(-1);if(e.key==='ArrowRight')slide(1)})
-function choose(i,j){let g=data[i][3];sel[g]=[i,j];if([1,3,7,8].includes(i))photo(i,i===8?1-j:i===3?+(j===2):j);else photo(i,0);if(g>0)pick((g-1)%2);else calc()}
+function choose(i,j){
+ const g=data[i][3];sel[g]=[i,j];
+ const photoIndex=[8,15].includes(i)?1-j:[3,13].includes(i)?+(j===2):[1,7,10,11].includes(i)?j:0;
+ photo(i,photoIndex);if(g>0)pick(g>=5?2:(g-1)%2);else calc()
+}
 function calc(){
  el('notice').textContent='';el('sharebox').hidden=true;
 
  data.forEach((d,i)=>d[7].forEach((p,j)=>el('opt'+i+'-'+j).setAttribute('aria-pressed',sel[d[3]][0]===i&&sel[d[3]][1]===j)));
- for(let i=0;i<2;i++){
- let keys=[sel[0],sel[1+i],sel[3+i]],prices=keys.map(([k,j])=>data[k][7][j][0]),sum=prices.reduce((a,b)=>a+b);
- el('sum'+i).textContent='¥'+sum.toLocaleString('zh-CN');
- el('tot'+i).innerHTML=keys.map(([k,j],m)=>'<div><span>'+data[k][0]+' · '+(k===5?'泳池树屋':k===6?'全景村舍':k===0?'一卧别墅':data[k][7][j][1].split(' · ')[0])+'</span><b>¥'+prices[m]+'</b></div>').join('')+'<div class="mini">人均约 ¥'+Math.round(sum/2)+'　'+(prices[0]>1500||prices[1]>1000||prices[2]>500?'有住宿超出单段预算':'各段在预算内')+'</div>';
+ for(let i=0;i<3;i++){
+ const refs=roomRefs(i),prices=refs.map(([k,j])=>data[k][7][j][0]),sum=prices.reduce((a,b)=>a+b,0);
+ el('sum'+i).textContent=fmt(sum);
+ const above=prices.some((p,m)=>p>nightCounts[roomGroups[i][m]]*(roomGroups[i][m]===1||roomGroups[i][m]===2||roomGroups[i][m]===7?1000:500));
+ el('tot'+i).innerHTML=roomGroups[i].map((g,m)=>'<div><span>2/'+Number(dates[g][0])+' '+shortRoom(g)+'</span><b>'+fmt(prices[m])+'</b></div>').join('')+'<div class="mini">人均约 '+fmt(sum/2)+'　'+(above?'有住宿超出单段预算':'各段在预算内')+'</div>';
  }
  renderBudget();
 }
@@ -248,15 +333,18 @@ function sync(){
  if(!west){ends[0][0][0]='从东岸上船，去拉贾利马';ends[0][1][2][0][2]='天气好就从公共观景台看日出。早餐前去 Diamond Beach 崖顶散步，不把下海列为必做项目。';tails[0][0][1]='入住拉贾利马，散步去千岛和树屋观景点。'}
  el('plans').children[0].querySelector('strong').textContent=west?'佩尼达岛 · 竹树屋':'佩尼达岛 · 海上日出';el('plans').children[0].querySelector('i').textContent='A　住一晚佩尼达岛';el('plans').children[1].querySelector('strong').textContent='罗威纳 · '+label+'与海豚';
 }
-function pick(i){mode=i;sync();document.querySelectorAll('#plans button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));show(day);calc()}
+function pick(i){mode=i;sync();
+ el('comboRooms').hidden=i!==2;el('oldRooms').hidden=i===2;
+ [...el('roomtabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ document.querySelectorAll('#plans button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));show(day);calc()}
 'use strict';
 // Ground costs use units of 10,000 IDR. Lodging and manual CNY inputs stay in CNY.
-const pricingKeys=['diving','dining','boat','gear','water','temple','cliff','levy','visa','flight','extra','fx','margin','carA','carB'];
+const pricingKeys=['diving','dining','boat','gear','water','temple','cliff','levy','visa','flight','extra','fx','margin','carA','carB','carC'];
 const budgetVals=()=>pricingKeys.map(id=>el(id).type==='checkbox'?Number(el(id).checked):el(id).value);
 const defaults=budgetVals();
 const fmt=v=>'¥'+Math.round(v).toLocaleString('zh-CN');
 function restoreCosts(arr){
- if(arr?.length!==pricingKeys.length)return;
+ if(arr?.length===15)arr=[...arr,''];if(arr?.length!==pricingKeys.length)return;
  pricingKeys.forEach((id,i)=>{
   const v=String(arr[i]),x=el(id);
   if(x.type==='checkbox'){if(/^[01]$/.test(v))x.checked=v==='1'}
@@ -271,16 +359,16 @@ function num(id){
  return Math.round(+x.value);
 }
 function computeCosts(i){
- const west=sel[1][0]===4,yes=id=>el(id).checked,fx=num('fx'),cny=n=>Math.round(n*10000/fx);
- const reservations=[sel[0],sel[1+i],sel[3+i]].map(([k,r])=>data[k][7][r]);
- const stay=reservations.reduce((s,r)=>s+r[0],0),bf=reservations.reduce((s,r,j)=>s+(!r[1].includes('双早')?(j===0?3:1):0),0);
+ const west=i===2?sel[7][0]===14:sel[1][0]===4,yes=id=>el(id).checked,fx=num('fx'),cny=n=>Math.round(n*10000/fx);
+ const reservations=roomRefs(i).map(([k,r])=>data[k][7][r]);
+ const stay=reservations.reduce((s,r)=>s+r[0],0),bf=reservations.reduce((s,r,j)=>s+(!r[1].includes('双早')?nightCounts[roomGroups[i][j]]:0),0);
  const [breakfast,lunch,dinner,snacks]=[[4,5,8,2],[6,10,16,4],[10,18,28,7]][+el('dining').value];
  const participants=2,dives=+el('diving').value,watch=+el('boat').value;
- const cars=[['机场 → 艾湄湾',70]];
- if(yes('water'))cars.push(['水宫停车等候预留',15]);
+ const cars=i===2?[['机场 → 罗威纳',75],['罗威纳 → 艾湄湾',80]]:[['机场 → 艾湄湾',70]];
+ if(i!==2&&yes('water'))cars.push(['水宫停车等候预留',15]);
  const boats=[],tickets=[];
- if(yes('water'))tickets.push(['水宫 9 × 2 人',18]);
- if(i===0){
+ if(i!==2&&yes('water'))tickets.push(['水宫 9 × 2 人',18]);
+ if(i!==1){
   cars.push(['艾湄湾 → 库桑巴码头',60]);
   if(west)cars.push(['上岛接车、精灵坠崖和绿竹别墅',60],['绿竹别墅 → 回程码头',20]);
   else cars.push(['Sampalan → 拉贾利马',35],['拉贾利马 → Banjar Nyuh',45]);
@@ -292,46 +380,46 @@ function computeCosts(i){
   if(yes('temple')){cars.push(['水神庙停留预留',20]);tickets.push(['布拉坦湖水神庙 10 × 2 人',20])}
   if(yes('cliff')){cars.push(['库塔 → 乌鲁瓦图 → 机场半日车',50]);tickets.push(['乌鲁瓦图 6 × 2 人，不含火舞',12])}
   else cars.push(['库塔 → 机场',15]);
-  if(watch)boats.push(watch===2?['观豚包船 1 艘，两人共用',60]:['观豚拼船 10 × 2 人',20]);
  }
+ if(i!==0&&watch)boats.push(watch===2?['观豚包船 1 艘，两人共用',60]:['观豚拼船 10 × 2 人',20]);
  const sum=a=>a.reduce((s,x)=>s+x[1],0);
- const carKey=i?'carB':'carA',manual=el(carKey).value!==''&&el(carKey).validity.valid;
+ const carKey='car'+'ABC'[i],manual=el(carKey).value!==''&&el(carKey).validity.valid;
  const meal=participants*(bf*breakfast+6*lunch+5*dinner+6*snacks);
  const diveUnit=[0,100,140][dives];
  const vals=[stay,manual?num(carKey):cny(sum(cars)),cny(sum(boats)),cny(diveUnit*participants),yes('gear')?cny(20):0,cny(sum(tickets)),cny(meal),yes('levy')?cny(30):0,yes('visa')?cny(100):0,num('flight'),num('extra')];
  const total=vals.reduce((a,b)=>a+b,0),ready=Math.ceil(total*(100+num('margin'))/100);
  return {vals,total,ready,bf,breakfast,lunch,dinner,snacks,meal,diveUnit,dives,cars,boats,tickets,manual,auto:cny(sum(cars)),west};
 }
-const categories=['住宿 · 5 晚','包车及接送','船票或观豚船','体验潜','浮潜装备','门票及区域费','吃饭及饮料','巴厘岛旅游费','落地签','往返机票','保险及其他'];
+const categories=['住宿 · 5 晚','包车及接送','快船及观豚','体验潜','浮潜装备','门票及区域费','吃饭及饮料','巴厘岛旅游费','落地签','往返机票','保险及其他'];
 const hues=['#246b61','#588cb0','#8679aa','#c16747','#e49968','#b8973e','#8ba958','#94796d','#b67c87','#4d6396','#738588'];
 function renderBudget(){
- const plans=[computeCosts(0),computeCosts(1)], [a,b]=plans;
+ const plans=[0,1,2].map(computeCosts), [a,b,c]=plans;
  const v=el('visa').checked,rate=num('fx'),m=num('margin');
  el('scope').textContent='两名成人合住一间，按 1 元 ≈ '+rate.toLocaleString('zh-CN')+' 印尼盾折算。'+(num('flight')?'已加两人机票。':'未含机票。')+(v?'已加两人落地签。':'未含签证。')+(num('extra')?'已加自填费用。':'未含保险和购物。');
  plans.forEach((x,i)=>{
-  const key=i?'B':'A';
+  const key='ABC'[i];
   el('money'+key).textContent=fmt(x.total);
   el('person'+key).innerHTML='人均约 '+fmt(x.total/2)+' <span>含房费 '+fmt(x.vals[0])+'</span>';
   el('colors'+key).innerHTML=x.vals.map((p,j)=>p?'<span style="width:'+100*p/x.total+'%;background:'+hues[j]+'" title="'+categories[j]+' '+fmt(p)+'"></span>':'').join('');
   el('ready'+key).innerHTML='含 '+m+'% 备用金，准备 <b>'+fmt(x.ready)+'</b>';
   el('car'+key).placeholder='自动估算 '+fmt(x.auto);
  });
- for(let i=0;i<2;i++){
+ for(let i=0;i<3;i++){
   let parent=el('plans').children[i],label=parent.querySelector('.planPrice');
   if(!label){label=document.createElement('span');label.className='planPrice';parent.append(label)}
   label.textContent='两人约 '+fmt(plans[i].total)
  }
- const gap=a.total-b.total,big=categories.map((label,k)=>[label,a.vals[k]-b.vals[k]]).sort((x,y)=>Math.abs(y[1])-Math.abs(x[1]))[0];
- el('delta').textContent=(gap?(gap>0?'B 线':'A 线')+'少花 '+fmt(Math.abs(gap)):'两条路线价格相同')+'。'+(big[1]?'差额最大的是'+big[0]+'，'+(big[1]>0?'A':'B')+' 线多 '+fmt(Math.abs(big[1]))+'。':'')+(Math.abs(gap)<100?'差距在 ¥100 以内，按更想体验的项目选就好。':'');
- el('costrows').innerHTML=categories.map((n,j)=>j>=7&&!a.vals[j]&&!b.vals[j]?'':'<tr><th scope="row"><i style="background:'+hues[j]+'"></i>'+n+'</th><td>'+fmt(a.vals[j])+'</td><td>'+fmt(b.vals[j])+'</td></tr>').join('');
- el('costfoot').innerHTML='<tr><th scope="row">两人合计</th><td>'+fmt(a.total)+'</td><td>'+fmt(b.total)+'</td></tr>';
- el('mealnote').textContent='预计每人吃 6 顿午餐、5 顿晚餐，另留 6 天饮料和零食。扣掉套餐双早后，A 线另付 '+a.bf+' 天早餐，B 线另付 '+b.bf+' 天早餐。抵达日早餐、返程日晚餐未计。';
+ const diff=(x,y)=>x===y?'持平':(x>y?'多 ':'少 ')+fmt(Math.abs(x-y));
+ el('delta').textContent='C 线比 A 线'+diff(c.total,a.total)+'，比 B 线'+diff(c.total,b.total)+'。与 A 相比，C 的用车和船费合计'+diff(c.vals[1]+c.vals[2],a.vals[1]+a.vals[2])+'，多换一次酒店。';
+ el('costrows').innerHTML=categories.map((n,j)=>j>=7&&!a.vals[j]&&!b.vals[j]&&!c.vals[j]?'':'<tr><th scope="row"><i style="background:'+hues[j]+'"></i>'+n+'</th><td>'+fmt(a.vals[j])+'</td><td>'+fmt(b.vals[j])+'</td><td>'+fmt(c.vals[j])+'</td></tr>').join('');
+ el('costfoot').innerHTML='<tr><th scope="row">两人合计</th><td>'+fmt(a.total)+'</td><td>'+fmt(b.total)+'</td><td>'+fmt(c.total)+'</td></tr>';
+ el('mealnote').textContent='预计每人吃 6 顿午餐、5 顿晚餐，另留 6 天饮料和零食。扣掉套餐双早后，A 线另付 '+a.bf+' 天早餐，B 线另付 '+b.bf+' 天，C 线另付 '+c.bf+' 天早餐。抵达日早餐、返程日晚餐未计。';
  const list=rows=>rows.length?rows.map(([label,amt])=>'<div><span>'+label+'</span><b>'+amt+' 万</b></div>').join(''):'<div>未选此项</div>';
- el('ledger').innerHTML='<p>以下金额单位为万印尼盾，均为两人合计。车按整车、船票按两人、观豚包船按整艘计算。每项先换成人民币取整，再相加。</p><div class="routefees">'+plans.map((x,i)=>'<article><h4>'+(i?'B · 罗威纳':x.west?'A · 佩尼达西线':'A · 佩尼达东线')+'</h4><h5>包车及接送</h5>'+(x.manual?'<p>已改用自填车费 '+fmt(x.vals[1])+'，下列分段仅供参考。</p>':'')+list(x.cars)+'<h5>船费</h5>'+list(x.boats)+'<h5>景点</h5>'+list(x.tickets)+'</article>').join('')+'</div>'+
+ el('ledger').innerHTML='<p>以下金额单位为万印尼盾，均为两人合计。车按整车、船票按两人、观豚包船按整艘计算。每项先换成人民币取整，再相加。</p><div class="routefees">'+plans.map((x,i)=>'<article><h4>'+(i===2?'C · 两地都去':i===1?'B · 罗威纳':x.west?'A · 佩尼达西线':'A · 佩尼达东线')+'</h4><h5>包车及接送</h5>'+(x.manual?'<p>已改用自填车费 '+fmt(x.vals[1])+'，下列分段仅供参考。</p>':'')+list(x.cars)+'<h5>船费</h5>'+list(x.boats)+'<h5>景点</h5>'+list(x.tickets)+'</article>').join('')+'</div>'+
  '<p><b>潜水</b>　'+(a.dives?'每人 '+a.dives+' 潜，按每人 '+a.diveUnit+' 万 × 2 人。已含潜水装备及艾湄湾接送。':'已取消体验潜预算。')+(el('gear').checked?'另一天岸边浮潜，租具 10 万 × 2 套。':'不另租浮潜装备。')+'</p>'+
- '<p><b>用餐</b>　每人早餐 '+a.breakfast+' 万、午餐 '+a.lunch+' 万、晚餐 '+a.dinner+' 万、每天零食饮料 '+a.snacks+' 万。两人餐饮合计 A '+a.meal+' 万，B '+b.meal+' 万。</p>'+
+ '<p><b>用餐</b>　每人早餐 '+a.breakfast+' 万、午餐 '+a.lunch+' 万、晚餐 '+a.dinner+' 万、每天零食饮料 '+a.snacks+' 万。两人餐饮合计 A '+a.meal+' 万，B '+b.meal+' 万，C '+c.meal+' 万。</p>'+
  '<p><b>其他</b>　巴厘岛旅游费按 15 万/人，落地签按 50 万/人，仅勾选后计入。观豚按自行去约定的海滩集合，不含额外接驳。车船价格按普通行李预估，超重另计。</p>';
- el('bar').textContent='两人合计　A '+fmt(a.total)+'　 /　 B '+fmt(b.total)+'　↑';
+ el('bar').textContent='两人　A '+fmt(a.total)+'  /  B '+fmt(b.total)+'  /  C '+fmt(c.total)+' ↑';
 }
 function setUpBudget(){
  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{el('bar').hidden=entry.isIntersecting}).observe(el('budget'));
@@ -348,19 +436,19 @@ function setUpBudget(){
 }
 
 setUpBudget();
-for(let g=0;g<5;g++){el('group'+g).innerHTML=data.map((d,i)=>d[3]===g?panel(i):'').join('')}
-data.forEach((d,i)=>photo(i,i===8?1:0));pick(0);
+for(let g=0;g<9;g++){el('group'+g).innerHTML=data.map((d,i)=>d[3]===g?panel(i):'').join('')}
+data.forEach((d,i)=>photo(i,[8,15].includes(i)?1:0));pick(0);
 
 const state=new URLSearchParams(location.search);
 const opts=state.get('rooms')?.split(',');
-if(opts?.length===5&&opts.every((val,index)=>{if(!/^\d+-\d+$/.test(val))return false;const [room,rate]=val.split('-').map(Number);return data[room]?.[3]===index&&data[room][7][rate]})){
+if([5,9].includes(opts?.length)&&opts.every((val,index)=>{if(!/^\d+-\d+$/.test(val))return false;const [room,rate]=val.split('-').map(Number);return data[room]?.[3]===index&&data[room][7][rate]})){
  opts.forEach((v)=>choose(...v.split('-').map(Number)));
 }
-pick(state.get('plan')==='B'?1:0);
+pick(state.get('plan')==='A'?0:state.get('plan')==='B'?1:2);
 if(/^[0-6]$/.test(state.get('day')||''))show(Number(state.get('day')));
 el('share').onclick=async()=>{
  const url=new URL(location.href);
- url.search=new URLSearchParams({plan:mode?'B':'A',day:String(day),rooms:sel.map(a=>a.join('-')).join(',')});
+ url.search=new URLSearchParams({plan:'ABC'[mode],day:String(day),rooms:sel.map(a=>a.join('-')).join(',')});
  if(budgetVals().join(',')!==defaults.join(','))url.searchParams.set('cost',budgetVals().join(','));
  url.hash=location.hash==='#budget'?'budget':'';
  el('sharebox').hidden=true;
