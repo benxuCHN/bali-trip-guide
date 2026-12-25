@@ -20,10 +20,31 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 #compare[data-on="move"] tbody td:nth-child(2),#compare[data-on="two"] tbody td:nth-child(3){color:#0d594e;background:#e2f1e9;font-weight:650}
 #cards.multi{grid-template-columns:repeat(2,minmax(0,1fr))}#cards .btn{margin:3px 0}#old{font-size:13px;color:#526660}
 @media(max-width:740px){#versus{font-size:12px}#versus td,#versus th{padding:7px 3px}#compare{padding:13px 10px}#compare .modes strong{font-size:14px}#cards.multi{grid-template-columns:1fr}#compare .modes span{display:block;font-size:12px}}
+#added{scroll-margin-top:14px;background:#fffdf6;border:1px solid #dfd7c1;margin:16px 0;padding:20px;border-radius:17px}#added h2{margin:0 0 4px;font-size:23px}#added .changes{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.changes>div{background:#e8f1ea;padding:13px;border-radius:12px}.changes b{display:block;color:#12584d;font-size:16px}.changes a,#added a{color:#105c51}.changes a{font-weight:650}.changes small{margin:6px 0;line-height:1.6}.changes strong{font-size:21px;display:block;color:#995026}#added details{margin-top:8px}#added p{font-size:14px;margin:7px 0}#added .basebudget{color:#915122;font-size:17px;font-weight:bold}#added[hidden]{display:none}#journey .newstop{background:#e3f2e8;border-radius:9px;padding:9px 8px;color:#074e44}#journey article{scroll-margin-top:14px}#diff{font-weight:650;color:#0f594d;margin:10px 0}
+@media(max-width:680px){#added{padding:13px}#added .changes{grid-template-columns:1fr}#added h2{font-size:20px}.changes strong{font-size:16px;float:right;margin-left:6px}.changes>div{padding:11px 13px}.changes small{margin:4px 0}}
 </style>
 <main>
 <header><strong>BALI　/　2027.02.09 – 02.14</strong><button id="share">复制分享链接</button></header><div id="copied" role="status"></div>
-<div id="cover"><div><div class="k">本岛东部 ＋ 佩尼达东西线　·　两人一间　/　六天五晚</div><h1>佩尼达两晚<br>先看日出，再向西</h1><p>2 月 11 日住东岸，12 日去精灵坠崖和破碎海滩后，住西北部的绿竹别墅。13 日从 Banjar Nyuh 回沙努尔。可切换到东岸连住版对比。</p><nav><a href="hotel-map.html">四区住宿地图 ↗</a><a href="#compare">比较两晚住法</a><a href="#west" onclick="if(three)init(false)">两处必去 ↓</a><a href="#route">每天怎么走</a><a href="#stays">携程房型</a><a href="#money">两人费用</a></nav></div><figure><img src="images/raja21.jpg" alt="拉贾利马酒店木屋露台"><figcaption>拉贾利马官网 · Premium 露台参考，非默认房型</figcaption></figure></div>
+<div id="cover"><div><div class="k">本岛东部 ＋ 佩尼达东西线　·　两人一间　/　六天五晚</div><h1>佩尼达两晚<br>先看日出，再向西</h1><p>艾湄湾看日落，佩尼达看精灵坠崖、破碎海滩和天使浴池，最后在沙努尔看双亭日出。</p><nav><a href="hotel-map.html">四区住宿地图 ↗</a><a href="#compare">比较两晚住法</a><a href="#west" onclick="if(three)init(false)">两处必去 ↓</a><a href="#route">每天怎么走</a><a href="#stays">携程房型</a><a href="#money">两人费用</a></nav></div><figure><img src="images/raja21.jpg" alt="拉贾利马酒店木屋露台"><figcaption>拉贾利马官网 · Premium 露台参考，非默认房型</figcaption></figure></div>
+<section id="added">
+<div class="k">推荐行程　/　2 + 2 + 1　·　两人五晚</div>
+<h2>沿途加三站，住宿和船班不变</h2>
+<div class="basebudget">¥6,600 → ¥6,709　·　两人 +¥109</div>
+<div class="changes">
+<div><strong>+ ¥109</strong><b>2/9　日落观景台</b><small>17:15 从 Lipah 出发，约 18:43 日落。把第一顿晚餐放到观景台。</small><a href="#d9">看接机和晚餐安排 ↓</a></div>
+<div><strong>+ ¥0</strong><b>2/12　天使浴池</b><small>破碎海滩看完步行前往。到绿竹别墅推迟约半小时，仍在 8 小时包车内。</small><a href="#west">看西线包车安排 ↓</a></div>
+<div><strong>+ ¥0</strong><b>2/14　卡朗双亭</b><small>05:50 从酒店沿海步行，约 06:21 日出。12:30 送机不变。</small><a href="#d14">看日出和送机安排 ↓</a></div>
+</div>
+<p>按原可退房型、原汇率和两人当地开销估算。含 10% 机动金约 ¥7,380。<a href="#money">改价格并重算</a>　<a href="hotel-map.html#spots">打卡地图</a></p>
+<details open><summary>为什么只多 ¥109？</summary>
+<p><b>日落用车 +¥73。</b>当地短途参考单程 5 万至 15 万印尼盾以上，按每车每程 10 万、两程共 20 万估算。请酒店或当地司机报往返价，提前约好接回时间。</p>
+<p><b>晚餐只补差额 +¥36。</b>普通时段低消参考每人 15 万，可抵餐饮。原餐费中给这顿划出 30 万，两人这次按含税费 40 万预留，只补 10 万。低消、税费、座位和取消规则下单前向店家确认，未取得当天报价。</p>
+<p><b>其余两站预计不加钱。</b>破碎海滩和天使浴池共用停车区，按同一处门票计。精灵坠崖和这组景点两人共计 10 万已在原表内。卡朗海滩步行到达，无门票，不租船。包车若另收绕行、超时费或实际消费更高，按确认价改表。</p>
+<p>若短途每程按 5–15 万、晚餐按 30–40 万估，两人增量约 ¥36–145。这是试算区间，节假日和特殊座位可能更贵。</p>
+</details>
+<details><summary>费用、日出日落和景点依据</summary><p>
+<a href="https://www.sunsetpointamedbali.com/">观景台官网及预约</a> · <a href="https://menu.sunsetpointamedbali.com/">菜单</a> · <a href="https://www.baliholidaysecrets.com/sunset-point-amed/">普通低消参考</a> · <a href="https://www.baliholidaysecrets.com/getting-around-amed/">短途车费参考</a> · <a href="https://visitpenida.com/attractions/broken-beach/">西岸联票与步道</a> · <a href="https://www.bali-advice.com/destinations/nusa-penida/things-to-do/broken-beach-angel-billabong/">海浪提醒</a> · <a href="https://denpasartourism.com/en/article/pantai-karang">卡朗海滩</a> · <a href="https://www.balipost.com/news/2025/06/15/465219/Pantai-Karang-Sanur%2CDestinasi-Favorit...html">入场说明</a> · <a href="https://www.timeanddate.com/sun/@1651507?month=2&amp;year=2027">艾湄湾日落</a> · <a href="https://www.timeanddate.com/sun/@7350989?month=2&amp;year=2027">沙努尔日出</a>。天文时间为当地时间，云层和山体会影响实景。
+</p></details></section>
 <section id="compare">
 <div class="k">佩尼达岛 · 2 月 11 日至 13 日</div><h2>两晚怎么住，才少走回头路？</h2>
 <p>两种住法都从 Sampalan 上岛，12 日去精灵坠崖和破碎海滩，13 日坐同一班 13:00 快船回沙努尔。真正拉开差距的是看完破碎海滩后去哪住。</p>
@@ -43,9 +64,11 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 <tr><th>12 日包车预留</th><td>¥400</td><td>¥400</td></tr>
 <tr><th>13 日送港预留</th><td>约 ¥73</td><td>约 ¥164</td></tr>
 <tr><th>13 日双人早餐</th><td>约 ¥44</td><td>房费已含</td></tr>
-<tr><th>六天五晚 · 两人</th><td>¥6,600</td><td>¥6,569</td></tr>
+<tr><th>原行程 · 两人</th><td>¥6,600</td><td>¥6,569</td></tr>
+<tr><th>三站新增</th><td>¥109</td><td>未加入</td></tr>
+<tr><th>当前合计 · 两人</th><td>¥6,709</td><td>¥6,569</td></tr>
 </tbody></table>
-<small>表内为可退房型的基准对比，按整项折算取整。下方房型和实价仅更改当前方案。前段相同，11 日港口到东岸留 45–60 分钟，12 日东岸到精灵坠崖留 60–90 分钟，再到破碎海滩留 30–45 分钟。岛上全程计入上述五段，含路况和停车余量，不含游览、用餐和换房。时间由区域车程推算，需司机确认。<a href="https://visitpenida.com/transport/getting-around/">车程依据</a> · <a href="https://waitrav.com/category/transportation/hotel-banjar-nyuh-port">送港分区参考</a></small>
+<small>仅推荐分住版加入这三站。比较住法本身看「原行程」一行，相差 ¥31。表内为可退房型的基准对比，按整项折算取整。下方房型和实价仅更改当前方案。前段相同，11 日港口到东岸留 45–60 分钟，12 日东岸到精灵坠崖留 60–90 分钟，再到破碎海滩留 30–45 分钟。岛上全程计入上述五段，含路况和停车余量，不含游览、用餐和换房。时间由区域车程推算，需司机确认。<a href="https://visitpenida.com/transport/getting-around/">车程依据</a> · <a href="https://waitrav.com/category/transportation/hotel-banjar-nyuh-port">送港分区参考</a></small>
 <div class="alert">分住的前提是司机确认能带行李、沿途看管并送到不同酒店。若要另付异地送达费，按报价替换下方包车金额。担心行李、想早到景点避人群，或想保留第二次等东岸日出的机会，就选连住。</div>
 <details id="old"><summary>旧版对照 · 只住岛上一晚，不含西线</summary><button id="three">查看 3＋1＋1 潜水优先版</button></details>
 </section>
@@ -59,8 +82,8 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 <div class="rooms" id="cards"></div>
 <p id="staynote" class="alert"></p>
 <section id="money"><div class="between"><h2>两人预算 · 人民币</h2><button id="reset">恢复估算</button></div>
-<p>下列输入框可填携程实际双人合计，清空恢复估算。切换行程将恢复该方案的默认值。1 元按 2,750 印尼盾。印尼盾金额以万为单位。</p>
-<div id="rows"></div><div class="cost"><span>合计 <b id="total"></b></span><span id="reserve"></span></div>
+<p>各项可填两人实际开销，观景台晚餐只填差额，清空恢复估算。切换行程将恢复该方案的默认值。1 元按 2,750 印尼盾。印尼盾金额以万为单位。</p>
+<div id="diff"></div><div id="rows"></div><div class="cost"><span>合计 <b id="total"></b></span><span id="reserve"></span></div>
 <small>未含往返机票、签证、保险、购物、酒水、树屋付费拍照或潜水摄影。以上含浮潜的项目以明细为准。船票若已含区域费，记得扣减。两种住两晚的方案都含岛上两次码头接送，另列西线包车。携程商品 ¥339 起，东岸酒店往返西岸要选东西线套餐，¥400 是整车预留，尚未确认实际跨区价。若车费已含景点费，请扣除重复预留。</small>
 <details><summary>车船与活动价格依据</summary><div id="refs" class="src"></div><p>携程公开起价不代表选定日期的结算价。2 月 11、12 日去程及 13 日回程均查到相应班次挂牌，未锁位。两次体验潜按当地店含接送报价估算。岛上用车、车程和观景费均为预留。</p></details></section>
 <footer>仅供行程比较，未代订。　<a href="https://benxuchn.github.io/bali-trip-guide/?plan=C#recommended">查看此前的三套路线</a></footer>
@@ -72,37 +95,46 @@ let three=params.get('n')==='3'&&location.hash!=='#west';
 let moving=!three&&(params.get('stay')==='split'||(!params.has('n')&&!params.has('west')&&!params.has('room')));
 const link=(s,u)=>'<a class="btn '+(u.includes('ctrip.com')?'ctrip':'')+'" target="_blank" rel="noopener" href="'+u+'">'+s+'</a>',ct=(s,k)=>link(s,ref[k]),map=(s,q)=>link(s,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q));
 const hotel=(k,a,b)=>'https://hotels.ctrip.com/hotels/'+k+'.html?checkIn=2027-02-'+('0'+a).slice(-2)+'&checkOut=2027-02-'+b+'&adult=2&children=0&room=1';
-const day=(n,stay,title,items,links)=>'<article'+(n===12&&!three?' id="west"':'')+'><time>2/'+n+'　周'+'二三四五六日'[n-9]+'<small>'+stay+'</small></time><div><h3>'+title+'</h3>'+items.map(([t,x])=>'<div class="item"><b>'+t+'</b><p>'+x+'</p></div>').join('')+'<div class="links">'+links+'</div></div></article>';
+const day=(n,stay,title,items,links)=>'<article'+(n===12&&!three?' id="west"':' id="d'+n+'"')+'><time>2/'+n+'　周'+'二三四五六日'[n-9]+'<small>'+stay+'</small></time><div><h3>'+title+'</h3>'+items.map(([t,x])=>'<div class="item'+(moving&&((n===9&&t==='17:15')||(n===12&&t==='12:15')||(n===14&&t==='05:50'))?' newstop':'')+'"><b>'+t+'</b><p>'+x+'</p></div>').join('')+'<div class="links">'+links+'</div></div></article>';
 function timeline(){
  const cross=three?12:11;
  id('why').textContent=moving?'推荐分住。按两段路的中间值估算，约少坐 1 小时 45 分钟，代价是多退房一次、早上先看钻石沙滩再出发。绿竹在西北部 Ped，方便次日去港口，离西线景点仍需坐车。':three?'仅供比较。此版本不含精灵坠崖与破碎海滩。岛上只有一个傍晚和一个清晨，不建议为赶西线压缩回程船的换票时间。':'两处都在西岸，安排在同一天包车往返。12 日不用赶船，13 日从东岸直接去码头。优先连住同一房型，省去出发前收拾行李。';
  id('journey').innerHTML=
- day(9,'住艾湄湾','机场 → 蒂尔塔冈加水宫 → Lipah 海滩',[
+ day(9,'住艾湄湾',moving?'机场 → 水宫（可选）→ Lipah → 日落观景台':'机场 → 蒂尔塔冈加水宫 → Lipah 海滩',[
  ['10:00','落地 DPS，入境、取行李和找司机预留 90 分钟。'],
  ['11:30','包车去艾湄湾，直达约 3–3.5 小时。请司机确认经水宫路线，途中留半小时简餐。'],
+ ...(moving?[[ '14:30','争取这时到达蒂尔塔冈加水宫，停留 45 分钟。15:00 以后才到就跳过，先保住日落。水宫到 Lipah 预留 45–60 分钟。'],
+ ['16:15','到 Vienna Beach Resort 放行李。和潜店确认明早接送，约好傍晚的往返用车。'],
+ ['17:15','新增 · 从 Lipah 乘车约 10–20 分钟去 Sunset Point Amed Bali。预订普通观景座，先核实低消可抵晚餐。'],
+ ['17:40','点晚餐，趁天亮拍海湾和阿贡火山。日落约 18:43，山体可能更早遮住太阳。'],
+ ['19:15','约车回酒店，预计 19:35 前到。若落地延误或遇雨，改 2/10 潜后休息充足再去，费用只算一次。']]:[
  ['14:30','若能在 15:30 前到水宫，停 45–60 分钟看水景和锦鲤。水宫 18:00 关门，若延误就直达酒店。'],
- ['16:30','预计 16:30–17:30 入住。海边吃饭，确认次日接送、健康要求和线上学习。']],ct('携程接机',9)+ct('包车询价',25)+map('水宫定位','Tirta Gangga Karangasem Bali'))+
+ ['16:30','预计 16:30–17:30 入住。海边吃饭，确认次日接送、健康要求和线上学习。']])],(moving?map('日落观景台','Sunset Point Amed Bali Bunutan')+link('观景台官网预约','https://www.sunsetpointamedbali.com/')+link('短途用车询价','https://amedexcursion.com/amed-local-taxi.html'):'')+ct('携程接机',9)+ct('包车询价',25)+map('水宫定位','Tirta Gangga Karangasem Bali'))+
  day(10,'住艾湄湾','Jemeluk 体验潜，两潜之间留足休息',[
  ['08:00','按 Amed White Sand Divers 计划从酒店接，先听讲解、练习再下水。通常第一潜在 Jemeluk，第二潜视教练判断和海况安排。'],
  ['14:00','预计回店。记录最后出水时间，把下一段车程、最高海拔和航班交给潜店核对，遵守教练与潜水电脑限制。'],
- ['17:00','留在 Lipah 海边休息。携程 ¥522.5 起的商品主打图兰奔，先确认无证两潜、实际潜点、装备、教学语言及酒店接送。']],ct('携程体验潜',23)+ct('艾湄湾潜店报价',16)+ct('潜店联系',3))+
+ ...(moving?[[ '16:30','留在 Lipah 海边散步、吃晚饭。若昨天错过日落，体力合适再于 17:15 出发，沿用昨天的接送安排。'],['20:00','核对 11 日去库桑巴的司机、路线、船票和港口。携程体验潜商品以图兰奔为主，预订时先确认无证两潜能否改为 Jemeluk。']]:[['17:00','留在 Lipah 海边休息。携程 ¥522.5 起的商品主打图兰奔，先确认无证两潜、实际潜点、装备、教学语言及酒店接送。']])],ct('携程体验潜',23)+ct('艾湄湾潜店报价',16)+ct('潜店联系',3))+
  (three?day(11,'住艾湄湾','留给潜水的机动日',[
  ['08:00','前一天未潜成可问潜店能否改到今天。已完成就睡到自然醒，海况好再在 Lipah 短时浮潜。'],
  ['15:00','海边咖啡、休息。若今天补潜，重新核对明日上车时间、路线海拔与船班。']],map('Lipah 海滩','Lipah Beach Amed Bali')):'')+
  day(cross,'住拉贾利马','库桑巴 → Sampalan → 佩尼达东岸',[
  ['08:30','满足潜后出行要求再退房去 Kusamba，预留 2.5–3 小时。先找 Loket The Angkal 柜台，Jl. Pantai No.17，再吃午饭。'],
- ['12:45','带护照和电子票换票。13:45 搭 The Angkal，约 14:05–14:15 抵达 Sampalan。'],
+ ...(moving?[[ '11:30','预计 11:00–11:30 抵达。只在不影响午餐和换票时选盐田或蝙蝠洞寺其中一处，最迟 12:30 回到柜台。']]:[]),
+ ['12:45','带护照和电子票换票。'],['13:45','搭 The Angkal，约 14:05–14:15 抵达 Sampalan。'],
  ['14:30','码头接车，约 45–60 分钟到 The Raja Lima，入住后放行李。'],
- ['16:15','步行去千岛观景点和 Rumah Pohon 树屋外景。到得晚就在酒店露台看海。']],ct('携程点对点',24)+ct('携程去程船票',21)+ct('去程取票位置',13)+ct('上岛接车位置',14)+ct('2/'+cross+' 船班',three?18:27)+ct('岛内用车询价',26)+map('树屋观景点','Rumah Pohon Molenteng Nusa Penida'))+
- (moving?day(12,'住绿竹别墅','钻石沙滩 → 精灵坠崖 → 破碎海滩 → 西北部',[
+ ['16:15','步行去千岛观景点和 Rumah Pohon 树屋外景。到得晚就在酒店露台看海。'],...(moving?[[ '18:00','在东岸吃晚饭，提前收好行李并与次日司机确认两家酒店、停车和行李看管。']]:[])],ct('携程点对点',24)+ct('携程去程船票',21)+ct('去程取票位置',13)+ct('上岛接车位置',14)+ct('2/'+cross+' 船班',three?18:27)+ct('岛内用车询价',26)+map('树屋观景点','Rumah Pohon Molenteng Nusa Penida'))+
+ (moving?day(12,'住绿竹别墅','钻石沙滩 → 精灵坠崖 → 破碎海滩 → 天使浴池 → 绿竹别墅',[
  ['06:00','前一晚收好行李，早上从酒店公共平台等日出。天亮后步行去钻石沙滩崖顶看景，不下崖。前一天下午若未到树屋，优先保留钻石沙滩。'],
  ['07:30','回拉贾利马吃早饭、退房。证件和贵重物品随身，司机到店确认行李放置与看管安排。'],
  ['08:15','包车从东岸出发，给横穿全岛留 60–90 分钟。比连住方案晚出发，遇到一日游客的概率更高。'],
  ['09:45','精灵坠崖 Kelingking Beach，留 60 分钟在开放的崖顶观景区看恐龙湾。'],
  ['10:45','去破碎海滩，预留 30–45 分钟，含停车和步行。'],
- ['11:30','破碎海滩 Broken Beach / Pasih Uug，看天然石拱，留 45–60 分钟。12:30 在附近午餐。'],
- ['13:30','预留 45–60 分钟去 Ped 一带的 Penida Bambu Green Villas。约 14:15–14:30 到，按酒店规定寄存行李或入住。无须折回东岸。']],ct('携程 · 东西线包车',26)+map('钻石沙滩','Diamond Beach Nusa Penida')+map('精灵坠崖','Kelingking Beach Viewpoint Nusa Penida')+map('破碎海滩','Broken Beach Pasih Uug Nusa Penida')+map('绿竹别墅','Penida Bambu Green Villas Jalan Raya Adegan Ped')+
- '<details class="ask"><summary>下单前请司机确认异地送达与行李 · 复制询价</summary><p id="asktext">2027 年 2 月 12 日 2 位成人带行李，08:15 从 The Raja Lima 接，先去精灵坠崖 Kelingking Beach，再去破碎海滩 Broken Beach / Pasih Uug，午餐后约 14:30 送至 Penida Bambu Green Villas（Jalan Raya Adegan, Ped，非 Suites）。请确认 8 小时东西线套餐能否异地接送、后备厢能否放行李、游览时司机能否留车看管，含跨区、停车和行李的总价是多少？2 月 13 日 10:30 从绿竹别墅送 Banjar Nyuh Harbour 请另报价。</p><button id="copyAsk" type="button">复制询价</button></details>'):
+ ['11:30','破碎海滩 Broken Beach / Pasih Uug。看天然石拱约 45 分钟，和司机约好在同一停车区会合。'],
+ ['12:15','新增 · 从石拱步行约 5–10 分钟到天使浴池 Angel’s Billabong。留约 20 分钟远观潮池，只在开放护栏内看，不下水。浪大、封路或严重晚点就跳过。'],
+ ['12:45','步行回停车区，13:00 左右在附近午餐。14:00 前上车，保留两处必去点的游览时间。'],
+ ['14:00','去 Ped 的 Penida Bambu Green Villas，车程预留 45–60 分钟，14:45–15:00 入住。08:15 起算 8 小时至 16:15，按 15:00 到店还留 75 分钟余量。'],
+ ['17:00','在绿竹别墅休息，确认明日送港。晚上不折返东岸。']],ct('携程 · 东西线包车',26)+map('钻石沙滩','Diamond Beach Nusa Penida')+map('精灵坠崖','Kelingking Beach Viewpoint Nusa Penida')+map('破碎海滩','Broken Beach Pasih Uug Nusa Penida')+map('天使浴池',"Angel's Billabong Nusa Penida")+map('绿竹别墅','Penida Bambu Green Villas Jalan Raya Adegan Ped')+
+ '<details class="ask"><summary>下单前请司机确认异地送达与行李 · 复制询价</summary><p id="asktext">2027 年 2 月 12 日 2 位成人带行李，08:15 从 The Raja Lima 接，先去精灵坠崖 Kelingking Beach，再去破碎海滩 Broken Beach / Pasih Uug，同一停车区步行去天使浴池 Angel’s Billabong，午餐后 14:00 出发，约 14:45–15:00 送至 Penida Bambu Green Villas（Jalan Raya Adegan, Ped，非 Suites）。请确认 8 小时东西线套餐能否异地接送、后备厢能否放行李、游览时司机能否留车看管，两景点是否共用一张票，含跨区、停车和行李的总价是多少？2 月 13 日 10:30 从绿竹别墅送 Banjar Nyuh Harbour 请另报价。</p><button id="copyAsk" type="button">复制询价</button></details>'):
  three?'':day(12,'住佩尼达','必去 · 精灵坠崖 ＋ 破碎海滩',[
  ['07:00','The Raja Lima 大堂包车出发。前晚请酒店安排早饭或打包。东西横穿预留 60–90 分钟。若今天换房，出发前交行李。'],
  ['08:30','精灵坠崖 Kelingking Beach。留约 60 分钟看恐龙湾全景、拍照，只走开放的崖顶观景区，不下崖。'],
@@ -114,11 +146,14 @@ function timeline(){
  day(13,'住沙努尔','Banjar Nyuh → 沙努尔，提前回本岛',[
  moving?['08:00','绿竹别墅醒来，早餐自理。今天不再回东岸，享受酒店和泳池，10:00 前整理好行李。']:['06:00',three?'酒店等日出，天亮后只看钻石沙滩崖顶，08:00 回店吃早饭。':'在酒店看日出，天亮后步行到钻石沙滩崖顶。08:00 回店早餐，09:00 整理行李。遇雨跳过观景，按时去码头。'],
  moving?['10:30','绿竹退房，约车前往 Banjar Nyuh，按 15–30 分钟预留，约 11:00 前抵达。先找柜台，再吃午饭。']:['09:30','预订车辆来酒店接，去 Banjar Nyuh 预留 60–90 分钟。请勿回到 Sampalan。'],
- ['12:00','最迟中午换票，目标 Angel Billabong 13:00 开船，13:45 到 Sanur。提前吃午饭。'],
- ['14:10','下船后再留 15–30 分钟车程到酒店。傍晚沿海散步，最后一晚不再跨区。']],(moving?map('绿竹别墅','Penida Bambu Green Villas Ped'):map('钻石沙滩','Diamond Beach Nusa Penida'))+ct('携程回程船票',22)+map('回程换票港','Banjar Nyuh Harbour Nusa Penida')+ct('2/13 船班',19)+ct('码头接送',24))+
- day(14,'返程','沙努尔海边早餐 → DPS 机场',[
- ['08:00','酒店附近散步、早餐。11:30 前退房，附近吃午餐。'],
- ['12:30','专车送机，预计 30–45 分钟，堵车按 60–90 分钟预留。目标 15:30 前到机场，实际以航班和航司要求倒推。']],ct('携程送机',9));
+ ['12:00','最迟中午换票，提前吃午饭。'],['13:00','计划搭 Angel Billabong 快船，约 13:45 到 Sanur。'],
+ ['14:10','下船后再留 15–30 分钟车程到酒店。傍晚沿海散步，最后一晚不再跨区。'],...(moving?[[ '15:00','入住 Peneeda View Beach Hotel，留在本岛休息。'],['17:00','从酒店沿海滨步道向北散步，趁天亮确认去 Pantai Karang 的入口和清晨出门方式。附近吃晚餐。']]:[])],(moving?map('绿竹别墅','Penida Bambu Green Villas Ped'):map('钻石沙滩','Diamond Beach Nusa Penida'))+ct('携程回程船票',22)+map('回程换票港','Banjar Nyuh Harbour Nusa Penida')+ct('2/13 船班',19)+ct('码头接送',24))+
+ day(14,'返程',moving?'卡朗双凉亭日出 → 酒店早餐 → DPS 机场':'沙努尔海边早餐 → DPS 机场',[
+ ...(moving?[[ '05:50','新增 · 从 Peneeda View 沿海滨步道向北步行，预留 10–20 分钟。06:10 前抵达 Pantai Karang，在岸边找双凉亭机位。'],
+ ['06:21','预计日出。拍海面和双亭，能否拍出亭子浮在海上的效果取决于潮位和天气。'],
+ ['06:50','沿原路步行回酒店，约 07:10 到。下大雨就取消晨拍，早餐和送机时间不变。']]:[]),
+ ['08:00','酒店附近散步、早餐。'],['11:30','退房，附近吃午餐。'],
+ ['12:30','专车送机，预计 30–45 分钟，堵车按 60–90 分钟预留。目标 15:30 前到机场，实际以航班和航司要求倒推。']],(moving?map('卡朗海滩双亭','Pantai Karang Sanur Bali'):'')+ct('携程送机',9));
 }
 const sets=[
  [['带露台双人房 · 连住免换房',1056,'两晚 ¥528/晚，含双早，2/5 23:59 前可退。露台房不保证海景，酒店公共平台可以看日出。'],
@@ -149,28 +184,29 @@ function stay(){
  id('cards').classList.toggle('multi',moving);id('cards').innerHTML=card('vienp.webp','携程 · 海景高级间','艾湄湾 · 维也纳海滩',445*n,'2/9 入住，¥445 × '+n+' 晚。含双早，可退至 2/7 23:59，需等确认，最长 12 小时。',link('携程查房',hotel(2650699,9,cross)))+
  (moving?stopovers(sel):card(sea||split?'raja.webp':'raja21.jpg',sea||split?'携程 · 海景阳台豪华双人房':'酒店官网 · Premium 外观，非露台房实拍','佩尼达 · 拉贾利马',unit[1],unit[2],split?book(11,12)+' '+book(12,13):book(cross,13)))+
  card('sans.webp','携程 · 标准房','沙努尔 · Peneeda View',493,'2/13 入住，1 晚，不含早，可退至 2/11 23:59。位于巴厘岛本岛，酒店中文名容易混淆。',link('携程查房',hotel(685472,13,14)));
- id('staynote').textContent='退改时间均为当地时间。'+(moving?'绿竹要搜 Penida Bambu Green Villas，勿订到同名 Suites。东岸 ¥528 的可退露台房比日常上限多 ¥28。若选择 ¥475 的不可退房搭配 ¥606 树屋，全程约 ¥6,547，留意停航损失。':three?'艾湄湾若想换花园小屋，珊瑚景一卧简易别墅双早三晚 ¥1,326，床宽仅 1.31 米。':'默认露台房每晚比日常上限多 ¥28，省去搬行李。想把钱花在一晚海景上，选分两单的组合，先问酒店如何寄存行李。')+' 船班受天气影响，优先考虑可退套餐。';
- values=[445*n+unit[1]+493,moving?873:964,247,1018,120,moving?1280:1236,109,three?73:0,...(three?[]:[400,36])];tally()
+ id('staynote').textContent='退改时间均为当地时间。'+(moving?'绿竹要搜 Penida Bambu Green Villas，勿订到同名 Suites。东岸 ¥528 的可退露台房比日常上限多 ¥28。若选择 ¥475 的不可退房搭配 ¥606 树屋，按三站默认增量全程约 ¥6,656，留意停航损失。':three?'艾湄湾若想换花园小屋，珊瑚景一卧简易别墅双早三晚 ¥1,326，床宽仅 1.31 米。':'默认露台房每晚比日常上限多 ¥28，省去搬行李。想把钱花在一晚海景上，选分两单的组合，先问酒店如何寄存行李。')+' 船班受天气影响，优先考虑可退套餐。';
+ values=[445*n+unit[1]+493,moving?873:964,247,1018,120,moving?1280:1236,109,three?73:0,...(three?[]:[400,36]),...(moving?[73,36]:[])];tally()
 }
-const fields=[['住宿','5 晚合计，按上方房型计算'],['接送及水宫停靠','接机 70、水宫停靠 20、库桑巴 50、上岛接 35、离岛送 45、沙努尔接 20、送机 25，合计 265 万'],['去回快船','外籍成人每人去 14 万、回 20 万，2 人合计 68 万'],['两人各两潜','每人 140 万，含装备及艾湄湾接送'],['水宫、区域费与东岸门票','水宫 18 万、区域费 5 万、两处观景预留 10 万'],['两人用餐','午餐 6 次、晚餐 5 次、另付早餐 1 次，加饮料共 340 万'],['巴厘岛旅游费','两名外籍成人合计 30 万'],['浮潜或其他',''],['2/12 东西线包车','两人共用一辆车，8 小时，含跨区的预算预留。另两次码头接送已在上方计入。'],['西线两处观景预留','暂按每处每人 2.5 万，共 10 万印尼盾，按现场收取为准。']];
+const fields=[['住宿','5 晚合计，按上方房型计算'],['接送及水宫停靠','接机 70、水宫停靠 20、库桑巴 50、上岛接 35、离岛送 45、沙努尔接 20、送机 25，合计 265 万'],['去回快船','外籍成人每人去 14 万、回 20 万，2 人合计 68 万'],['两人各两潜','每人 140 万，含装备及艾湄湾接送'],['水宫、区域费与东岸门票','水宫 18 万、区域费 5 万、两处观景预留 10 万'],['两人用餐','午餐 6 次、晚餐 5 次、另付早餐 1 次，加饮料共 340 万'],['巴厘岛旅游费','两名外籍成人合计 30 万'],['浮潜或其他',''],['2/12 东西线包车','两人共用一辆车，8 小时，含跨区的预算预留。另两次码头接送已在上方计入。'],['西线两项门票','暂按每处每人 2.5 万，共 10 万印尼盾，按现场收取为准。'],['日落观景台往返车费','2/9 两人一辆车，10 万 × 2 程。若取消或已含接送，填 0。'],['观景台晚餐差额','两人晚餐按 40 万减原餐费内 30 万。只填多付部分，若已在用餐栏计入，填 0。']];
 function tally(){
  let total=values.reduce((s,v,i)=>s+(i&&extras[i]!=null?extras[i]:v),0);
  id('sum').textContent=id('total').textContent=price(total);id('more').textContent='含住宿 '+price(values[0])+' · 看明细 ↓';id('reserve').textContent='含 10% 余量 '+price(Math.ceil(total*11/10));
- id('hotelSum').textContent=price(values[0]);id('copied').textContent='';
+ id('diff').textContent=moving?'三站额外费用 '+price((extras[10]??73)+(extras[11]??36))+'　·　同房型、同其余开支，去掉新增项为 '+price(total-(extras[10]??73)-(extras[11]??36)):'';id('hotelSum').textContent=price(values[0]);id('copied').textContent='';
 }
 const baseCar=fields[1][1],baseMeal=fields[5][1];
 function init(which,opt=0,manual=[],move=false){
- three=which;extras=manual;moving=!three&&move;
+ three=which;extras=manual;moving=!three&&move;id('added').hidden=!moving;
  document.querySelector('#cover h1').innerHTML=moving?'佩尼达两晚<br>先看日出，再向西':three?'艾湄湾三晚<br>留一天给补潜':'佩尼达两晚<br>东岸连住，西岸一日';
- document.querySelector('#cover p').textContent=moving?'11 日住东岸，12 日看完精灵坠崖、破碎海滩后入住西北部的绿竹别墅，13 日从 Banjar Nyuh 回沙努尔。':three?'此旧版不含两处西线必去点，仅供对照。':'两晚都住拉贾利马，12 日往返精灵坠崖和破碎海滩，13 日看完钻石沙滩后去码头。';
+ document.querySelector('#cover p').textContent=moving?'先在艾湄湾看日落，佩尼达东岸和西北各住一晚。精灵坠崖、破碎海滩和天使浴池同日走，最后在沙努尔拍双亭日出。':three?'此旧版不含两处西线必去点，仅供对照。':'两晚都住拉贾利马，12 日往返精灵坠崖和破碎海滩，13 日看完钻石沙滩后去码头。';
  id('compare').dataset.on=moving?'move':three?'three':'two';
  id('move').setAttribute('aria-pressed',moving);id('old').open=three;
  fields[1][1]=moving?'接机 70、水宫停靠 20、库桑巴 50、上岛接 35、绿竹送港 20、沙努尔接 20、送机 25，合计 240 万':baseCar;
  fields[5][1]=moving?'午餐 6 次、晚餐 5 次、另付绿竹和沙努尔两人早餐各 1 次，加饮料共 352 万':baseMeal;
  id('two').setAttribute('aria-pressed',!three&&!moving);id('three').setAttribute('aria-pressed',three);
  const list=sets[moving?2:+three];id('choice').innerHTML=list.map(([t,v],i)=>'<option value="'+i+'">'+price(v)+' · '+t+'</option>').join('');id('choice').value=list[opt]?opt:0;
+ fields[9][1]=moving?'精灵坠崖、破碎海滩与天使浴池联票，两项各 2 人 × 2.5 万，共 10 万。':'每处每人 2.5 万，共 10 万。';
  fields[7][1]=three?'含一天浮潜装备 20 万，若改补潜可填 0':'未另安排浮潜。需要可填租具、摄影等金额';
- id('rows').innerHTML=fields.slice(0,three?8:10).map(([title,note],i)=>'<div class="row"><div>'+title+'<small>'+note+'</small></div>'+(i?'<input type="number" aria-label="'+title+'" min="0" max="99999" step="1" inputmode="numeric" id="x'+i+'">':'<b id="hotelSum"></b>')+'</div>').join('');
+ id('rows').innerHTML=fields.slice(0,three?8:moving?12:10).map(([title,note],i)=>'<div class="row"><div>'+title+'<small>'+note+'</small></div>'+(i?'<input type="number" aria-label="'+title+'" min="0" max="99999" step="1" inputmode="numeric" id="x'+i+'">':'<b id="hotelSum"></b>')+'</div>').join('');
  timeline();stay();
  for(let i=1;i<values.length;i++){let item=id('x'+i);item.placeholder=values[i];item.value=extras[i]??'';item.oninput=()=>{extras[i]=item.value!==''&&item.validity.valid?+item.value:null;tally()}}
 }
