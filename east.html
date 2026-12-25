@@ -12,24 +12,56 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 .rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}.room img{width:100%;display:block;aspect-ratio:2/1;object-fit:cover}.room>div{padding:15px}.room h3{font-size:16px}.room p,.room a{font-size:14px}.room p{margin:6px 0}.room b{color:#895326}label{display:block;margin:13px 0 4px;font-weight:650}select{width:100%;max-width:100%;font-weight:500}#money h2{margin:0 0 7px}.row{padding:9px 0;border-bottom:1px solid #e6eae6}.row div{flex:1}.row small{display:block}.row input{width:92px;text-align:right;padding:6px;cursor:text;font-weight:600}.row input::placeholder{color:#1b584e;opacity:1}footer{margin:16px 0}.row b{padding-right:12px}.src{font-size:13px;display:flex;gap:6px 14px;flex-wrap:wrap}summary{font-weight:650;cursor:pointer}details{margin-top:15px}#copied{overflow-wrap:anywhere;color:#135b44;font-size:13px}a,button,summary{touch-action:manipulation}html{scroll-padding-top:15px}
 @media(max-width:740px){main{padding:14px 13px 45px}#cover,.rooms{grid-template-columns:1fr}#cover>div{padding:20px}figure{min-height:165px}nav{margin-top:13px}.modes{gap:7px}.modes button{padding:11px}.modes [aria-pressed=true]{padding:10px}.modes strong{font-size:15px}.modes span{font-size:12px}.days article{display:block;padding:14px}time{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-bottom:5px}.item{grid-template-columns:51px 1fr;font-size:14px}.cost{padding:10px 13px}.cost span{font-size:13px}.cost b{font-size:20px}section{padding:14px}h2{font-size:22px}p{font-size:14px}.row{font-size:14px}.row input{width:77px}select{font-size:14px}.room img{aspect-ratio:2.3/1}header strong{letter-spacing:.05em}}
 #west{border:2px solid #266b60;background:#f7fffa;scroll-margin-top:12px}#west h3{color:#0c5a50}.ask{width:100%;color:#185952;margin-top:6px;font-size:14px}.ask p{margin:8px 0}.ask button{padding:5px 10px}.row{overflow-wrap:anywhere}
+#compare h2{margin:2px 0 8px}#compare .modes{margin:12px 0}#compare .alert{margin:10px 0}
+#versus{width:100%;border-collapse:collapse;margin:14px 0 8px;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+#versus th,#versus td{padding:7px 11px;border-bottom:1px solid #dbe5de}
+#versus th:first-child{text-align:left;font-weight:520;width:36%}#versus thead{background:#194b48;color:white}
+#versus tbody tr:last-child{font-weight:bold;background:#f0f1e7}#versus tbody tr:last-child th{font-weight:700}
+#compare[data-on="move"] tbody td:nth-child(2),#compare[data-on="two"] tbody td:nth-child(3){color:#0d594e;background:#e2f1e9;font-weight:650}
+#cards.multi{grid-template-columns:repeat(2,minmax(0,1fr))}#cards .btn{margin:3px 0}#old{font-size:13px;color:#526660}
+@media(max-width:740px){#versus{font-size:12px}#versus td,#versus th{padding:7px 3px}#compare{padding:13px 10px}#compare .modes strong{font-size:14px}#cards.multi{grid-template-columns:1fr}#compare .modes span{display:block;font-size:12px}}
 </style>
 <main>
 <header><strong>BALI　/　2027.02.09 – 02.14</strong><button id="share">复制分享链接</button></header><div id="copied" role="status"></div>
-<div id="cover"><div><div class="k">本岛东部 ＋ 佩尼达东西线　·　两人一间　/　六天五晚</div><h1>住在佩尼达东岸<br>留一天去西岸</h1><p>推荐路线把 2 月 12 日整天留给精灵坠崖和破碎海滩。上岛当晚看树屋，离岛前看钻石沙滩，两晚连住拉贾利马。</p><nav><a href="#west" onclick="if(three)init(false)">两处必去 ↓</a><a href="#route">每天怎么走</a><a href="#stays">携程房型</a><a href="#money">两人费用</a></nav></div><figure><img src="images/raja21.jpg" alt="拉贾利马酒店木屋露台"><figcaption>拉贾利马官网 · Premium 露台参考，非默认房型</figcaption></figure></div>
-<div class="modes"><button id="two"><strong>推荐 · 含两处必去点</strong><span>艾湄湾 2 晚 · 佩尼达 2 晚 · 沙努尔 1 晚</span></button><button id="three"><strong>旧版 · 不含西线</strong><span>艾湄湾 3 晚 · 佩尼达 1 晚 · 沙努尔 1 晚</span></button></div>
-<p id="why"></p><small>默认 2＋2＋1。西线新增包车暂留 ¥400、两处观景费预留约 ¥36，合计比原东线多约 ¥436。</small><div class="cost"><span>两人当地预算　<b id="sum"></b></span><a href="#money" id="more"></a></div>
+<div id="cover"><div><div class="k">本岛东部 ＋ 佩尼达东西线　·　两人一间　/　六天五晚</div><h1>佩尼达两晚<br>先看日出，再向西</h1><p>2 月 11 日住东岸，12 日去精灵坠崖和破碎海滩后，住西北部的绿竹别墅。13 日从 Banjar Nyuh 回沙努尔。可切换到东岸连住版对比。</p><nav><a href="#compare">比较两晚住法</a><a href="#west" onclick="if(three)init(false)">两处必去 ↓</a><a href="#route">每天怎么走</a><a href="#stays">携程房型</a><a href="#money">两人费用</a></nav></div><figure><img src="images/raja21.jpg" alt="拉贾利马酒店木屋露台"><figcaption>拉贾利马官网 · Premium 露台参考，非默认房型</figcaption></figure></div>
+<section id="compare">
+<div class="k">佩尼达岛 · 2 月 11 日至 13 日</div><h2>两晚怎么住，才少走回头路？</h2>
+<p>两种住法都从 Sampalan 上岛，12 日去精灵坠崖和破碎海滩，13 日坐同一班 13:00 快船回沙努尔。真正拉开差距的是看完破碎海滩后去哪住。</p>
+<div class="modes"><button id="move"><strong>推荐 · 东西各一晚</strong><span>拉贾利马 → 绿竹树屋</span></button><button id="two"><strong>少搬行李 · 连住东岸</strong><span>拉贾利马住两晚</span></button></div>
+<p id="why"></p>
+<table id="versus">
+<thead><tr><th>默认组合</th><th>先东后西</th><th>东岸连住</th></tr></thead>
+<tbody>
+<tr><th>2/11 晚</th><td>露台房 ¥528</td><td>露台房 ¥528</td></tr>
+<tr><th>2/12 晚</th><td>树屋 ¥606</td><td>露台房 ¥528</td></tr>
+<tr><th>破碎海滩回酒店</th><td>45–60 分</td><td>90–120 分</td></tr>
+<tr><th>酒店去回程港</th><td>15–30 分</td><td>60–90 分</td></tr>
+<tr><th>上述两段合计</th><td>1–1.5 小时</td><td>2.5–3.5 小时</td></tr>
+<tr><th>岛上全程用车</th><td>3时15分–4时45分</td><td>4时45分–6时45分</td></tr>
+<tr><th>换酒店次数 · 全程</th><td>3 次</td><td>2 次</td></tr>
+<tr><th>岛上两晚住宿</th><td>¥1,134</td><td>¥1,056</td></tr>
+<tr><th>12 日包车预留</th><td>¥400</td><td>¥400</td></tr>
+<tr><th>13 日送港预留</th><td>约 ¥73</td><td>约 ¥164</td></tr>
+<tr><th>13 日双人早餐</th><td>约 ¥44</td><td>房费已含</td></tr>
+<tr><th>六天五晚 · 两人</th><td>¥6,600</td><td>¥6,569</td></tr>
+</tbody></table>
+<small>表内为可退房型的基准对比，按整项折算取整。下方房型和实价仅更改当前方案。前段相同，11 日港口到东岸留 45–60 分钟，12 日东岸到精灵坠崖留 60–90 分钟，再到破碎海滩留 30–45 分钟。岛上全程计入上述五段，含路况和停车余量，不含游览、用餐和换房。时间由区域车程推算，需司机确认。<a href="https://visitpenida.com/transport/getting-around/">车程依据</a> · <a href="https://waitrav.com/category/transportation/hotel-banjar-nyuh-port">送港分区参考</a></small>
+<div class="alert">分住的前提是司机确认能带行李、沿途看管并送到不同酒店。若要另付异地送达费，按报价替换下方包车金额。担心行李、想早到景点避人群，或想保留第二次等东岸日出的机会，就选连住。</div>
+<details id="old"><summary>旧版对照 · 只住岛上一晚，不含西线</summary><button id="three">查看 3＋1＋1 潜水优先版</button></details>
+</section>
+<div class="cost"><span>两人当地预算　<b id="sum"></b></span><a href="#money" id="more"></a></div>
 <h2 id="route">逐日行程与预订</h2><p>均为巴厘岛当地时间。携程页面需扫码选套餐，蓝色按钮为携程入口。车程为规划预留，开船时间、柜台和行李额度以出票信息为准。</p>
 <div id="journey" class="days"></div>
 <div class="alert">若 13 日返程有明显停航风险，出发前调整岛上住宿和船票，改留本岛。若已在岛上，按港方通知改最早可行船班并联系酒店和航空公司。雨天不走湿滑的下崖台阶。 <a href="https://maritim.bmkg.go.id/">查海况</a></div>
 <h2 id="stays">五晚住哪里</h2>
 <p>携程 2026 年 12 月 25 日查询，2 位成人、1 间，按含税每晚均价计算。只改房型会更新住宿、总价和分享链接。确认页请复核日期和床型。</p>
-<label for="choice">佩尼达岛的房型</label><select id="choice"></select>
+<label for="choice">佩尼达的两晚房型与合计价</label><select id="choice"></select>
 <div class="rooms" id="cards"></div>
 <p id="staynote" class="alert"></p>
 <section id="money"><div class="between"><h2>两人预算 · 人民币</h2><button id="reset">恢复估算</button></div>
 <p>下列输入框可填携程实际双人合计，清空恢复估算。切换行程将恢复该方案的默认值。1 元按 2,750 印尼盾。印尼盾金额以万为单位。</p>
 <div id="rows"></div><div class="cost"><span>合计 <b id="total"></b></span><span id="reserve"></span></div>
-<small>未含往返机票、签证、保险、购物、酒水、树屋付费拍照或潜水摄影。以上含浮潜的项目以明细为准。船票若已含区域费，记得扣减。推荐版含岛上两次码头接送，另列西线包车。携程商品 ¥339 起，东岸酒店往返西岸要选东西线套餐，¥400 是整车预留，尚未确认实际跨区价。若车费已含景点费，请扣除重复预留。</small>
+<small>未含往返机票、签证、保险、购物、酒水、树屋付费拍照或潜水摄影。以上含浮潜的项目以明细为准。船票若已含区域费，记得扣减。两种住两晚的方案都含岛上两次码头接送，另列西线包车。携程商品 ¥339 起，东岸酒店往返西岸要选东西线套餐，¥400 是整车预留，尚未确认实际跨区价。若车费已含景点费，请扣除重复预留。</small>
 <details><summary>车船与活动价格依据</summary><div id="refs" class="src"></div><p>携程公开起价不代表选定日期的结算价。2 月 11、12 日去程及 13 日回程均查到相应班次挂牌，未锁位。两次体验潜按当地店含接送报价估算。岛上用车、车程和观景费均为预留。</p></details></section>
 <footer>仅供行程比较，未代订。　<a href="https://benxuchn.github.io/bali-trip-guide/?plan=C#recommended">查看此前的三套路线</a></footer>
 </main>
@@ -37,12 +69,13 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 const id=s=>document.getElementById(s),price=v=>'¥'+Math.round(v).toLocaleString('zh-CN'),ref=["", "", "", "https://www.amedwhitesanddivers.com/contact-us/", "https://amedtourbali.com/transport-taxi-service/", "", "", "https://www.dreamsadventurepenida.com/nusa-penida-taxi-transfer/", "https://sanurharbour.com/taxi-service/", "https://car.ctrip.com/airport-transfers/landing", "https://www.therajalima.com/", "", "", "https://maps.app.goo.gl/qpuYHU3Bezr8SzMu9", "https://maps.app.goo.gl/s3Tdc4exb3s6A6xv6", "", "https://www.amedwhitesanddivers.com/courses/introduction-into-diving/", "https://www.baliexoticislandtour.com/airport-transfer/", "https://www.ticketboat.id/en/search_boat?type=oneway&origin=Kusamba&destination=Nusa+Penida&destination_harbor=Sampalan&departDate=12+Feb+2027&returnDate=", "https://www.ticketboat.id/en/search_boat?type=oneway&origin=Banjar+Nyuh&destination=Bali&destination_harbor=Sanur&departDate=13+Feb+2027&returnDate=", "", "https://huodong.ctrip.com/ottd-activity/dest/t96490642.html", "https://huodong.ctrip.com/ottd-activity/dest/t88007334.html", "https://huodong.ctrip.com/ottd-activity/dest/t48998896.html", "https://huodong.ctrip.com/ottd-activity/dest/t102376929.html", "https://huodong.ctrip.com/ottd-activity/dest/t68981074.html", "https://huodong.ctrip.com/ottd-activity/dest/t116472424.html", "https://www.ticketboat.id/en/search_boat?type=oneway&origin=Kusamba&destination=Nusa+Penida&destination_harbor=Sampalan&departDate=11+Feb+2027&returnDate="];
 const params=new URLSearchParams(location.search);
 let three=params.get('n')==='3'&&location.hash!=='#west';
+let moving=!three&&(params.get('stay')==='split'||(!params.has('n')&&!params.has('west')&&!params.has('room')));
 const link=(s,u)=>'<a class="btn '+(u.includes('ctrip.com')?'ctrip':'')+'" target="_blank" rel="noopener" href="'+u+'">'+s+'</a>',ct=(s,k)=>link(s,ref[k]),map=(s,q)=>link(s,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q));
 const hotel=(k,a,b)=>'https://hotels.ctrip.com/hotels/'+k+'.html?checkIn=2027-02-'+('0'+a).slice(-2)+'&checkOut=2027-02-'+b+'&adult=2&children=0&room=1';
 const day=(n,stay,title,items,links)=>'<article'+(n===12&&!three?' id="west"':'')+'><time>2/'+n+'　周'+'二三四五六日'[n-9]+'<small>'+stay+'</small></time><div><h3>'+title+'</h3>'+items.map(([t,x])=>'<div class="item"><b>'+t+'</b><p>'+x+'</p></div>').join('')+'<div class="links">'+links+'</div></div></article>';
 function timeline(){
  const cross=three?12:11;
- id('why').textContent=three?'仅供比较。此版本不含精灵坠崖与破碎海滩。岛上只有一个傍晚和一个清晨，不建议为赶西线压缩回程船的换票时间。':'两处都在西岸，安排在同一天包车往返。12 日不用赶船，13 日从东岸直接去码头。优先连住同一房型，省去出发前收拾行李。';
+ id('why').textContent=moving?'推荐分住。按两段路的中间值估算，约少坐 1 小时 45 分钟，代价是多退房一次、早上先看钻石沙滩再出发。绿竹在西北部 Ped，方便次日去港口，离西线景点仍需坐车。':three?'仅供比较。此版本不含精灵坠崖与破碎海滩。岛上只有一个傍晚和一个清晨，不建议为赶西线压缩回程船的换票时间。':'两处都在西岸，安排在同一天包车往返。12 日不用赶船，13 日从东岸直接去码头。优先连住同一房型，省去出发前收拾行李。';
  id('journey').innerHTML=
  day(9,'住艾湄湾','机场 → 蒂尔塔冈加水宫 → Lipah 海滩',[
  ['10:00','落地 DPS，入境、取行李和找司机预留 90 分钟。'],
@@ -56,12 +89,21 @@ function timeline(){
  (three?day(11,'住艾湄湾','留给潜水的机动日',[
  ['08:00','前一天未潜成可问潜店能否改到今天。已完成就睡到自然醒，海况好再在 Lipah 短时浮潜。'],
  ['15:00','海边咖啡、休息。若今天补潜，重新核对明日上车时间、路线海拔与船班。']],map('Lipah 海滩','Lipah Beach Amed Bali')):'')+
- day(cross,'住佩尼达','库桑巴 → Sampalan → 佩尼达东岸',[
+ day(cross,'住拉贾利马','库桑巴 → Sampalan → 佩尼达东岸',[
  ['08:30','满足潜后出行要求再退房去 Kusamba，预留 2.5–3 小时。先找 Loket The Angkal 柜台，Jl. Pantai No.17，再吃午饭。'],
  ['12:45','带护照和电子票换票。13:45 搭 The Angkal，约 14:05–14:15 抵达 Sampalan。'],
  ['14:30','码头接车，约 45–60 分钟到 The Raja Lima，入住后放行李。'],
  ['16:15','步行去千岛观景点和 Rumah Pohon 树屋外景。到得晚就在酒店露台看海。']],ct('携程点对点',24)+ct('携程去程船票',21)+ct('去程取票位置',13)+ct('上岛接车位置',14)+ct('2/'+cross+' 船班',three?18:27)+ct('岛内用车询价',26)+map('树屋观景点','Rumah Pohon Molenteng Nusa Penida'))+
- (three?'':day(12,'住佩尼达','必去 · 精灵坠崖 ＋ 破碎海滩',[
+ (moving?day(12,'住绿竹别墅','钻石沙滩 → 精灵坠崖 → 破碎海滩 → 西北部',[
+ ['06:00','前一晚收好行李，早上从酒店公共平台等日出。天亮后步行去钻石沙滩崖顶看景，不下崖。前一天下午若未到树屋，优先保留钻石沙滩。'],
+ ['07:30','回拉贾利马吃早饭、退房。证件和贵重物品随身，司机到店确认行李放置与看管安排。'],
+ ['08:15','包车从东岸出发，给横穿全岛留 60–90 分钟。比连住方案晚出发，遇到一日游客的概率更高。'],
+ ['09:45','精灵坠崖 Kelingking Beach，留 60 分钟在开放的崖顶观景区看恐龙湾。'],
+ ['10:45','去破碎海滩，预留 30–45 分钟，含停车和步行。'],
+ ['11:30','破碎海滩 Broken Beach / Pasih Uug，看天然石拱，留 45–60 分钟。12:30 在附近午餐。'],
+ ['13:30','预留 45–60 分钟去 Ped 一带的 Penida Bambu Green Villas。约 14:15–14:30 到，按酒店规定寄存行李或入住。无须折回东岸。']],ct('携程 · 东西线包车',26)+map('钻石沙滩','Diamond Beach Nusa Penida')+map('精灵坠崖','Kelingking Beach Viewpoint Nusa Penida')+map('破碎海滩','Broken Beach Pasih Uug Nusa Penida')+map('绿竹别墅','Penida Bambu Green Villas Jalan Raya Adegan Ped')+
+ '<details class="ask"><summary>下单前请司机确认异地送达与行李 · 复制询价</summary><p id="asktext">2027 年 2 月 12 日 2 位成人带行李，08:15 从 The Raja Lima 接，先去精灵坠崖 Kelingking Beach，再去破碎海滩 Broken Beach / Pasih Uug，午餐后约 14:30 送至 Penida Bambu Green Villas（Jalan Raya Adegan, Ped，非 Suites）。请确认 8 小时东西线套餐能否异地接送、后备厢能否放行李、游览时司机能否留车看管，含跨区、停车和行李的总价是多少？2 月 13 日 10:30 从绿竹别墅送 Banjar Nyuh Harbour 请另报价。</p><button id="copyAsk" type="button">复制询价</button></details>'):
+ three?'':day(12,'住佩尼达','必去 · 精灵坠崖 ＋ 破碎海滩',[
  ['07:00','The Raja Lima 大堂包车出发。前晚请酒店安排早饭或打包。东西横穿预留 60–90 分钟。若今天换房，出发前交行李。'],
  ['08:30','精灵坠崖 Kelingking Beach。留约 60 分钟看恐龙湾全景、拍照，只走开放的崖顶观景区，不下崖。'],
  ['09:30','乘车去破碎海滩，预留 30–45 分钟，含停车和步行。'],
@@ -70,10 +112,10 @@ function timeline(){
  ['16:00','有余力再步行去阿图海滩的崖顶观景点，雨天或回店晚就休息。']],ct('携程 · 东西线包车',26)+map('精灵坠崖','Kelingking Beach Viewpoint Nusa Penida')+map('破碎海滩','Broken Beach Pasih Uug Nusa Penida')+map('阿图海滩','Atuh Beach Nusa Penida')+
  '<details class="ask"><summary>下单前询价 · 复制给携程客服</summary><p id="asktext">2027 年 2 月 12 日两位成人，07:00 从佩尼达东岸 The Raja Lima 酒店出发，先到精灵坠崖 Kelingking Beach，再到破碎海滩 Broken Beach / Pasih Uug，午餐后原酒店送回，计划 14:30 到。请确认东西线 8 小时包车是否可以这样走，酒店能否接送，总价是否包含跨区、早出、停车、景点费，超时如何收费？</p><button id="copyAsk" type="button">复制询价</button></details>'))+
  day(13,'住沙努尔','Banjar Nyuh → 沙努尔，提前回本岛',[
- ['06:00',three?'酒店等日出，天亮后只看钻石沙滩崖顶，08:00 回店吃早饭。':'在酒店看日出，天亮后步行到钻石沙滩崖顶。08:00 回店早餐，09:00 整理行李。遇雨跳过观景，按时去码头。'],
- ['09:30','预订车辆来酒店接，去 Banjar Nyuh 预留 60–90 分钟。请勿回到 Sampalan。'],
+ moving?['08:00','绿竹别墅醒来，早餐自理。今天不再回东岸，享受酒店和泳池，10:00 前整理好行李。']:['06:00',three?'酒店等日出，天亮后只看钻石沙滩崖顶，08:00 回店吃早饭。':'在酒店看日出，天亮后步行到钻石沙滩崖顶。08:00 回店早餐，09:00 整理行李。遇雨跳过观景，按时去码头。'],
+ moving?['10:30','绿竹退房，约车前往 Banjar Nyuh，按 15–30 分钟预留，约 11:00 前抵达。先找柜台，再吃午饭。']:['09:30','预订车辆来酒店接，去 Banjar Nyuh 预留 60–90 分钟。请勿回到 Sampalan。'],
  ['12:00','最迟中午换票，目标 Angel Billabong 13:00 开船，13:45 到 Sanur。提前吃午饭。'],
- ['14:10','下船后再留 15–30 分钟车程到酒店。傍晚沿海散步，最后一晚不再跨区。']],map('钻石沙滩','Diamond Beach Nusa Penida')+ct('携程回程船票',22)+map('回程换票港','Banjar Nyuh Harbour Nusa Penida')+ct('2/13 船班',19)+ct('码头接送',24))+
+ ['14:10','下船后再留 15–30 分钟车程到酒店。傍晚沿海散步，最后一晚不再跨区。']],(moving?map('绿竹别墅','Penida Bambu Green Villas Ped'):map('钻石沙滩','Diamond Beach Nusa Penida'))+ct('携程回程船票',22)+map('回程换票港','Banjar Nyuh Harbour Nusa Penida')+ct('2/13 船班',19)+ct('码头接送',24))+
  day(14,'返程','沙努尔海边早餐 → DPS 机场',[
  ['08:00','酒店附近散步、早餐。11:30 前退房，附近吃午餐。'],
  ['12:30','专车送机，预计 30–45 分钟，堵车按 60–90 分钟预留。目标 15:30 前到机场，实际以航班和航司要求倒推。']],ct('携程送机',9));
@@ -83,19 +125,32 @@ const sets=[
  ['露台房一晚 ＋ 海景阳台一晚',1266,'11 日 ¥475 露台房不可退，12 日 ¥791 海景阳台房可退至 2/6 23:59。均含双早，需分两单并换房。'],
  ['露台房一晚 ＋ 海景阳台一晚 · 两晚可退',1319,'11 日 ¥528，12 日 ¥791，均含双早，各自可退至 2/5、2/6 的 23:59。需分两单并换房。'],
  ['露台房 · 两晚不可退',950,'¥475/晚，双早，节省 ¥106。确认能接受停航时的房费损失再订。'],
- ['海景阳台豪华双人房 · 连住',1582,'¥791/晚，双早，2/5 23:59 前可退。两晚都超出日常预算。']],
+ ['海景阳台豪华双人房 · 连住',1584,'¥792/晚，双早，2/5 23:59 前可退。两晚都超出日常预算。']],
  [['海景阳台豪华双人房',791,'双早，2/6 23:59 前可退。把唯一一晚的特色房留给海景。'],['带露台双人房',528,'双早，2/6 23:59 前可退，房间不保证海景。']]
 ];
+const combos=[
+ ['东岸露台房 ＋ 绿竹全景树屋',528,606],
+ ['东岸露台房 ＋ 绿竹简易别墅',528,422],
+ ['东岸海景阳台房 ＋ 绿竹简易别墅',792,422],
+ ['东岸海景阳台房 ＋ 绿竹全景树屋',792,606],
+ ['东岸露台房不可退 ＋ 绿竹全景树屋',475,606]
+];
+sets.push(combos.map(([name,e,w])=>[name,e+w]));
+function stopovers(idx){
+ let [title,e,w]=combos[idx],tree=w===606,sea=e===792;
+ return card(sea?'raja.webp':'raja21.jpg',sea?'携程 · 海景阳台豪华双人房':'酒店官网 · Premium 外观，非露台房实拍','2/11 东岸 · 拉贾利马',e,(sea?'海景阳台豪华双人房 50㎡。':'露台双人房 25㎡，不保证海景，公共平台可以看日出。')+'含双早，'+(e===475?'不可取消。':'2/5 23:59 前可退。'),link('携程 11–12 日',hotel(100625470,11,12)))+
+ card(tree?'tree.webp':'tphoto20.jpg',tree?'携程 · 全景树屋':'酒店官网 · 树屋参考，非简易别墅实拍','2/12 西北 · 佩尼达绿竹别墅',w,(tree?'全景树屋 12㎡，查价时余 1 间。':'浪漫简易别墅 9㎡，查价时余 2 间。此房型并非全景树屋。')+'床宽 1.51 米，无早，2/10 23:59 前可退。',link('携程 12–13 日',hotel(81316439,12,13))+' '+link('酒店位置','https://www.penidabambugreenvillas.com/en/location'));
+}
 let values=[],extras=[];
 const card=(image,cap,title,p,copy,links)=>'<div class="room"><img src="images/'+image+'" alt="'+cap+'"><div><small>'+cap+'</small><h3>'+title+'</h3><b>'+price(p)+'</b><p>'+copy+'</p>'+links+'</div></div>';
 function stay(){
- const sel=+id('choice').value,n=three?3:2,cross=n+9,split=!three&&(sel===1||sel===2),sea=three?sel===0:sel===4,unit=sets[+three][sel];
+ const sel=+id('choice').value,n=three?3:2,cross=n+9,split=!three&&(sel===1||sel===2),sea=three?sel===0:sel===4,unit=sets[moving?2:+three][sel];
  const book=(a,b)=>link('携程 '+a+'–'+b+' 日',hotel(100625470,a,b));
- id('cards').innerHTML=card('vienp.webp','携程 · 海景高级间','艾湄湾 · 维也纳海滩',445*n,'2/9 入住，¥445 × '+n+' 晚。含双早，可退至 2/7 23:59，需等确认，最长 12 小时。',link('携程查房',hotel(2650699,9,cross)))+
- card(sea||split?'raja.webp':'raja21.jpg',sea||split?'携程 · 海景阳台豪华双人房':'酒店官网 · Premium 外观，非露台房实拍','佩尼达 · 拉贾利马',unit[1],unit[2],split?book(11,12)+' '+book(12,13):book(cross,13))+
+ id('cards').classList.toggle('multi',moving);id('cards').innerHTML=card('vienp.webp','携程 · 海景高级间','艾湄湾 · 维也纳海滩',445*n,'2/9 入住，¥445 × '+n+' 晚。含双早，可退至 2/7 23:59，需等确认，最长 12 小时。',link('携程查房',hotel(2650699,9,cross)))+
+ (moving?stopovers(sel):card(sea||split?'raja.webp':'raja21.jpg',sea||split?'携程 · 海景阳台豪华双人房':'酒店官网 · Premium 外观，非露台房实拍','佩尼达 · 拉贾利马',unit[1],unit[2],split?book(11,12)+' '+book(12,13):book(cross,13)))+
  card('sans.webp','携程 · 标准房','沙努尔 · Peneeda View',493,'2/13 入住，1 晚，不含早，可退至 2/11 23:59。位于巴厘岛本岛，酒店中文名容易混淆。',link('携程查房',hotel(685472,13,14)));
- id('staynote').textContent='退改期限按当地时间。'+(three?'艾湄湾若想换花园小屋，珊瑚景一卧简易别墅双早三晚 ¥1,326，床宽仅 1.31 米。':'默认露台房每晚比日常上限多 ¥28，省去搬行李。想把钱花在一晚海景上，选分两单的组合，先问酒店如何寄存行李。')+' 船班受天气影响，优先考虑可退套餐。';
- values=[445*n+unit[1]+493,964,247,1018,120,1236,109,three?73:0,...(three?[]:[400,36])];tally()
+ id('staynote').textContent='退改时间均为当地时间。'+(moving?'绿竹要搜 Penida Bambu Green Villas，勿订到同名 Suites。东岸 ¥528 的可退露台房比日常上限多 ¥28。若选择 ¥475 的不可退房搭配 ¥606 树屋，全程约 ¥6,547，留意停航损失。':three?'艾湄湾若想换花园小屋，珊瑚景一卧简易别墅双早三晚 ¥1,326，床宽仅 1.31 米。':'默认露台房每晚比日常上限多 ¥28，省去搬行李。想把钱花在一晚海景上，选分两单的组合，先问酒店如何寄存行李。')+' 船班受天气影响，优先考虑可退套餐。';
+ values=[445*n+unit[1]+493,moving?873:964,247,1018,120,moving?1280:1236,109,three?73:0,...(three?[]:[400,36])];tally()
 }
 const fields=[['住宿','5 晚合计，按上方房型计算'],['接送及水宫停靠','接机 70、水宫停靠 20、库桑巴 50、上岛接 35、离岛送 45、沙努尔接 20、送机 25，合计 265 万'],['去回快船','外籍成人每人去 14 万、回 20 万，2 人合计 68 万'],['两人各两潜','每人 140 万，含装备及艾湄湾接送'],['水宫、区域费与东岸门票','水宫 18 万、区域费 5 万、两处观景预留 10 万'],['两人用餐','午餐 6 次、晚餐 5 次、另付早餐 1 次，加饮料共 340 万'],['巴厘岛旅游费','两名外籍成人合计 30 万'],['浮潜或其他',''],['2/12 东西线包车','两人共用一辆车，8 小时，含跨区的预算预留。另两次码头接送已在上方计入。'],['西线两处观景预留','暂按每处每人 2.5 万，共 10 万印尼盾，按现场收取为准。']];
 function tally(){
@@ -103,18 +158,25 @@ function tally(){
  id('sum').textContent=id('total').textContent=price(total);id('more').textContent='含住宿 '+price(values[0])+' · 看明细 ↓';id('reserve').textContent='含 10% 余量 '+price(Math.ceil(total*11/10));
  id('hotelSum').textContent=price(values[0]);id('copied').textContent='';
 }
-function init(which,opt=0,manual=[]){
- three=which;extras=manual;
- id('two').setAttribute('aria-pressed',!three);id('three').setAttribute('aria-pressed',three);
- const list=sets[+three];id('choice').innerHTML=list.map(([t,v],i)=>'<option value="'+i+'">'+price(v)+' · '+t+'</option>').join('');id('choice').value=list[opt]?opt:0;
+const baseCar=fields[1][1],baseMeal=fields[5][1];
+function init(which,opt=0,manual=[],move=false){
+ three=which;extras=manual;moving=!three&&move;
+ document.querySelector('#cover h1').innerHTML=moving?'佩尼达两晚<br>先看日出，再向西':three?'艾湄湾三晚<br>留一天给补潜':'佩尼达两晚<br>东岸连住，西岸一日';
+ document.querySelector('#cover p').textContent=moving?'11 日住东岸，12 日看完精灵坠崖、破碎海滩后入住西北部的绿竹别墅，13 日从 Banjar Nyuh 回沙努尔。':three?'此旧版不含两处西线必去点，仅供对照。':'两晚都住拉贾利马，12 日往返精灵坠崖和破碎海滩，13 日看完钻石沙滩后去码头。';
+ id('compare').dataset.on=moving?'move':three?'three':'two';
+ id('move').setAttribute('aria-pressed',moving);id('old').open=three;
+ fields[1][1]=moving?'接机 70、水宫停靠 20、库桑巴 50、上岛接 35、绿竹送港 20、沙努尔接 20、送机 25，合计 240 万':baseCar;
+ fields[5][1]=moving?'午餐 6 次、晚餐 5 次、另付绿竹和沙努尔两人早餐各 1 次，加饮料共 352 万':baseMeal;
+ id('two').setAttribute('aria-pressed',!three&&!moving);id('three').setAttribute('aria-pressed',three);
+ const list=sets[moving?2:+three];id('choice').innerHTML=list.map(([t,v],i)=>'<option value="'+i+'">'+price(v)+' · '+t+'</option>').join('');id('choice').value=list[opt]?opt:0;
  fields[7][1]=three?'含一天浮潜装备 20 万，若改补潜可填 0':'未另安排浮潜。需要可填租具、摄影等金额';
  id('rows').innerHTML=fields.slice(0,three?8:10).map(([title,note],i)=>'<div class="row"><div>'+title+'<small>'+note+'</small></div>'+(i?'<input type="number" aria-label="'+title+'" min="0" max="99999" step="1" inputmode="numeric" id="x'+i+'">':'<b id="hotelSum"></b>')+'</div>').join('');
  timeline();stay();
  for(let i=1;i<values.length;i++){let item=id('x'+i);item.placeholder=values[i];item.value=extras[i]??'';item.oninput=()=>{extras[i]=item.value!==''&&item.validity.valid?+item.value:null;tally()}}
 }
-id('choice').onchange=stay;id('two').onclick=()=>{if(three)init(false)};id('three').onclick=()=>{if(!three)init(true)};id('reset').onclick=()=>init(three,+id('choice').value);
+id('choice').onchange=stay;id('move').onclick=()=>{if(!moving)init(false,0,[],true)};id('two').onclick=()=>{if(three||moving)init(false)};id('three').onclick=()=>{if(!three)init(true)};id('reset').onclick=()=>init(three,+id('choice').value,[],moving);
 id('journey').addEventListener('click',async ev=>{if(ev.target.id!=='copyAsk')return;try{await navigator.clipboard.writeText(id('asktext').textContent);ev.target.textContent='已复制'}catch{ev.target.textContent='请长按上方文字复制'}});
-id('refs').innerHTML=[['携程岛内包车',ref[26]],['西线景点','https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/kelingking-beach-a-marvelous-wonder-in-the-southwest-of-nusa-penida'],['跨岛车程参考','https://nusapenida.tours/guides/nusa-penida-scooter-rental-and-road-safety/'],['接机与水宫加停','https://ameddriver.com/airport-transfer.html'],['水宫开放与收费','https://tamantirtagangga.com/en/fees/'],['库桑巴专车',ref[4]],['岛上专车',ref[7]],['沙努尔接车',ref[8]],['送机',ref[17]],['体验潜',ref[16]],['旅游费','https://lovebali.baliprov.go.id/'],['佩尼达收费','https://ppid.klungkungkab.go.id/pemerintah-kabupaten-klungkung-resmi-memberlakukan-retribusi-pariwisata-mulai-1-september-2026/']].map(a=>link(...a)).join('');
-id('share').onclick=async()=>{const u=new URL('https://benxuchn.github.io/bali-trip-guide/east.html');u.searchParams.set('n',three?3:2);if(!three)u.searchParams.set('west','1');u.searchParams.set('room',id('choice').value);extras.forEach((v,i)=>{if(v!=null)u.searchParams.set('x'+i,v)});try{await navigator.clipboard.writeText(u.href);id('copied').textContent='链接已复制，包含当前住法、房型和填写的预算。'}catch{id('copied').textContent=u.href}};
-init(three,/^[0-4]$/.test(params.get('room'))?+params.get('room'):0,fields.map((f,i)=>i&&(!three||i<8)&&/^\d{1,5}$/.test(params.get('x'+i))?+params.get('x'+i):null))
+id('refs').innerHTML=[['携程岛内包车',ref[26]],['绿竹别墅位置','https://www.penidabambugreenvillas.com/en/location'],['西北部送港','https://waitrav.com/category/transportation/hotel-banjar-nyuh-port'],['西线景点','https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/kelingking-beach-a-marvelous-wonder-in-the-southwest-of-nusa-penida'],['跨岛车程参考','https://nusapenida.tours/guides/nusa-penida-scooter-rental-and-road-safety/'],['接机与水宫加停','https://ameddriver.com/airport-transfer.html'],['水宫开放与收费','https://tamantirtagangga.com/en/fees/'],['库桑巴专车',ref[4]],['岛上专车',ref[7]],['沙努尔接车',ref[8]],['送机',ref[17]],['体验潜',ref[16]],['旅游费','https://lovebali.baliprov.go.id/'],['佩尼达收费','https://ppid.klungkungkab.go.id/pemerintah-kabupaten-klungkung-resmi-memberlakukan-retribusi-pariwisata-mulai-1-september-2026/']].map(a=>link(...a)).join('');
+id('share').onclick=async()=>{const u=new URL('https://benxuchn.github.io/bali-trip-guide/east.html');u.searchParams.set('n',three?3:2);if(!three)u.searchParams.set('west','1');if(moving)u.searchParams.set('stay','split');u.searchParams.set('room',id('choice').value);extras.forEach((v,i)=>{if(v!=null)u.searchParams.set('x'+i,v)});try{await navigator.clipboard.writeText(u.href);id('copied').textContent='链接已复制，包含当前住法、房型和填写的预算。'}catch{id('copied').textContent=u.href}};
+init(three,/^[0-4]$/.test(params.get('room'))?+params.get('room'):0,fields.map((f,i)=>i&&(!three||i<8)&&/^\d{1,5}$/.test(params.get('x'+i))?+params.get('x'+i):null),moving)
 </script></html>
