@@ -22,10 +22,81 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 @media(max-width:740px){#versus{font-size:12px}#versus td,#versus th{padding:7px 3px}#compare{padding:13px 10px}#compare .modes strong{font-size:14px}#cards.multi{grid-template-columns:1fr}#compare .modes span{display:block;font-size:12px}}
 #added{scroll-margin-top:14px;background:#fffdf6;border:1px solid #dfd7c1;margin:16px 0;padding:20px;border-radius:17px}#added h2{margin:0 0 4px;font-size:23px}#added .changes{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.changes>div{background:#e8f1ea;padding:13px;border-radius:12px}.changes b{display:block;color:#12584d;font-size:16px}.changes a,#added a{color:#105c51}.changes a{font-weight:650}.changes small{margin:6px 0;line-height:1.6}.changes strong{font-size:21px;display:block;color:#995026}#added details{margin-top:8px}#added p{font-size:14px;margin:7px 0}#added .basebudget{color:#915122;font-size:17px;font-weight:bold}#added[hidden]{display:none}#journey .newstop{background:#e3f2e8;border-radius:9px;padding:9px 8px;color:#074e44}#journey article{scroll-margin-top:14px}#diff{font-weight:650;color:#0f594d;margin:10px 0}
 @media(max-width:680px){#added{padding:13px}#added .changes{grid-template-columns:1fr}#added h2{font-size:20px}.changes strong{font-size:16px;float:right;margin-left:6px}.changes>div{padding:11px 13px}.changes small{margin:4px 0}}
+#photos{scroll-margin-top:14px;margin:14px 0 10px;padding:13px 15px;background:#e3ede5;border-radius:14px;color:#16463f}
+#photos .shead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#photos .shead b{font-size:18px}
+#photos .shead button,.open-view{color:white;background:#126056;cursor:pointer;border:none;border-radius:8px;padding:7px 12px;font-size:14px;font-weight:650}
+#photos p{font-size:13px;margin:6px 0}
+#photos .sdates{display:flex;gap:6px;margin-top:8px}
+#photos .sdates a{flex:1;text-decoration:none;background:#fff;color:#16584e;text-align:center;font-weight:650;padding:6px 0;font-size:14px;border-radius:7px}
+#photos .sdates a:hover{background:#c5ddd0}
+.scgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 20px}
+.scgrid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.scgrid.g1{grid-template-columns:minmax(0,1fr)}
+.scgrid.g1 .picbox{aspect-ratio:2.35}
+.scgrid.g3 .picbox{aspect-ratio:1.25}
+.scgrid .sctile{font:inherit;font-size:14px;line-height:1.45;background:#f6f6f0;color:#183e3b;text-align:left;align-self:stretch;padding:0;overflow:hidden;border:0;display:flex;flex-direction:column;cursor:zoom-in;border-radius:12px;min-width:0}
+.picbox{position:relative;display:block;aspect-ratio:1.75;width:100%;overflow:hidden;background:#dfebe5}
+.picbox img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.sctile:hover img{transform:scale(1.03)}
+.sctile em,.picbox i{position:absolute;top:9px;left:9px;font-size:12px;line-height:1.4;border-radius:7px;font-style:normal;font-weight:650;color:white;background:#092e2ad9;padding:4px 7px}
+.picbox i{top:auto;left:auto;bottom:8px;right:8px;background:#0d3531dc;font-size:12px}
+.picbox i.warm{background:#834419ed}.picbox i.must{background:#a1381def}
+.sctile .scname{display:block;padding:10px 12px 2px;font-size:16px;font-weight:700}
+.sctile .scnote{display:block;padding:0 12px 12px;color:#4b625e;font-size:13px;font-weight:400}
+.scdialog{padding:0;background:#102e2b;border:none;border-radius:16px;box-shadow:0 15px 65px #071b1c70;color:white;width:min(930px,96vw);max-width:96vw;max-height:96dvh;overflow-y:auto}
+.scdialog::backdrop{background:#071817e8}
+.scdialog .scbar,.scdialog .sctools{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 14px}
+.scdialog .scbar b{font-size:14px;font-weight:500;color:#d2ece1}
+.scdialog button{color:white;font:inherit;font-size:14px;line-height:1.5;padding:8px 13px;background:#ffffff1f;cursor:pointer;border-radius:9px;border:1px solid #ffffff30}
+.scdialog .scfull{width:100%;height:min(60dvh,68vw);object-fit:contain;background:#071917;display:block;touch-action:pan-y pinch-zoom}
+.scdialog .sclabel{padding:12px 16px 2px}
+.scdialog .sclabel b{font-size:20px}
+.scdialog p{color:#daeee4;font-size:14px;margin:3px 0 7px;line-height:1.5}
+.scdialog .scby{font-size:12px;color:#b8d4c8;overflow-wrap:anywhere}
+.scdialog a{color:#d7ecdc}
+.scdialog .sctools{padding:10px 16px 15px;font-size:14px}
+html:has(.scdialog[open]){overflow:hidden}
+.scsource{font-size:13px;color:#43615a;padding:7px 0;overflow-wrap:anywhere}.scsource summary{font-size:13px}.scsource li{margin:6px 0}.scsource a{color:#075d53}
+#six .oneday{grid-template-columns:46px minmax(0,1fr);scroll-margin-top:12px}
+#six .oneday .scgrid{margin:9px 0}
+#six .oneday>div:nth-child(2){min-width:0}
+#journey article>div{min-width:0}
+#journey article{grid-template-columns:110px minmax(0,1fr)}
+@media(max-width:680px){
+#photos{padding:10px}#photos .shead b{font-size:16px}#photos .shead button{font-size:13px;padding:7px 10px}
+#photos .sdates{gap:4px}#photos .sdates a{font-size:13px}
+#six .oneday{column-gap:8px;row-gap:5px}
+#six .oneday>div:nth-child(2){display:contents}
+#six .oneday .dtitle{align-self:center}
+#six .oneday .scgrid,#six .oneday p,#six .oneday small{grid-column:1/-1}
+.scgrid,.scgrid.g3{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 14px}
+.scgrid.g3 .sctile:first-child{grid-column:1/-1}
+.scgrid.g3 .sctile:first-child .picbox,.scgrid.g1 .picbox{aspect-ratio:1.94}
+.scgrid .picbox,.scgrid.g3 .picbox{aspect-ratio:1.1}
+.sctile .scname{font-size:14px;padding:8px 8px 2px}
+.sctile .scnote{font-size:12px;padding:0 8px 9px}
+.sctile em,.picbox i{font-size:11px;padding:3px 6px}
+.sctile em{left:6px;top:6px}.picbox i{right:6px;bottom:6px}
+.scdialog .scfull{height:49dvh}
+}
+@media(prefers-reduced-motion:reduce){.picbox img{transition:none}}
+#photos .shead .sctools{display:flex;flex-wrap:wrap;gap:7px}
+#photos .shead #scmode{color:#0d594d;background:transparent;border:1px solid #88aba0}
+#photos .shead #scmode[aria-pressed="true"]{background:#fff}
+#photos .shead .sctools button{padding:6px 11px}
+:root.justPics #journey .item,:root.justPics #journey .links,:root.justPics #six .oneday p{display:none}
+:root.justPics #journey .scgrid{margin-bottom:0}
+:root.justPics #six .oneday small{display:block;color:#725323}
+:root.justPics #journey time{font-size:17px}
+.scfoot{text-align:center;margin:12px 0 10px}
+.scfoot a{font-size:14px;font-weight:650;text-underline-offset:4px;display:inline-block;padding:8px 14px}
+.scfoot button{font-size:14px;font-weight:650;padding:8px 14px;border:1px solid #bbd4cb;border-radius:10px;cursor:pointer;background:#e3ede5;color:#12584d}
+@media(max-width:500px){#photos .shead{gap:5px}#photos .shead .sctools button{padding:6px 8px;font-size:12px}#photos .shead b{font-size:15px}#photos .shead .sctools{gap:4px}}
 </style>
 <main>
 <header><strong>BALI　/　2027.02.09 – 02.14</strong><button id="share">复制分享链接</button></header><div id="copied" role="status"></div>
-<div id="cover"><div><div class="k">本岛东部 ＋ 佩尼达东西线　·　两人一间　/　六天五晚</div><h1>佩尼达两晚<br>先看日出，再向西</h1><p>艾湄湾看日落，佩尼达看精灵坠崖、破碎海滩和天使浴池，最后在沙努尔看双亭日出。</p><nav><a href="hotel-map.html">四区住宿地图 ↗</a><a href="#compare">比较两晚住法</a><a href="#west" onclick="if(three)init(false)">两处必去 ↓</a><a href="#route">每天怎么走</a><a href="#stays">携程房型</a><a href="#money">两人费用</a></nav></div><figure><img src="images/raja21.jpg" alt="拉贾利马酒店木屋露台"><figcaption>拉贾利马官网 · Premium 露台参考，非默认房型</figcaption></figure></div>
+<div id="cover"><div><div class="k">本岛东部 ＋ 佩尼达东西线　·　两人一间　/　六天五晚</div><h1>佩尼达两晚<br>先看日出，再向西</h1><p>艾湄湾看日落，佩尼达看精灵坠崖、破碎海滩和天使浴池，最后在沙努尔看双亭日出。</p><nav><a href="#photos">六天实景 ↓</a><a href="hotel-map.html">四区住宿地图 ↗</a><a href="#compare">比较两晚住法</a><a href="#west" onclick="if(three)init(false)">两处必去 ↓</a><a href="#route">每天怎么走</a><a href="#stays">携程房型</a><a href="#money">两人费用</a></nav></div><figure><img src="images/raja21.jpg" alt="拉贾利马酒店木屋露台"><figcaption>拉贾利马官网 · Premium 露台参考，非默认房型</figcaption></figure></div>
 <section id="added">
 <div class="k">推荐行程　/　2 + 2 + 1　·　两人五晚</div>
 <h2>沿途加三站，住宿和船班不变</h2>
@@ -74,7 +145,7 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 </section>
 <div class="cost"><span>两人当地预算　<b id="sum"></b></span><a href="#money" id="more"></a></div>
 <h2 id="route">逐日行程与预订</h2><p>均为巴厘岛当地时间。携程页面需扫码选套餐，蓝色按钮为携程入口。车程为规划预留，开船时间、柜台和行李额度以出票信息为准。</p>
-<div id="journey" class="days"></div>
+<div id="photos"><div class="shead"><b id="sctotal">六天实景</b><div class="sctools"><button type="button" id="scmode" aria-pressed="false">只看图</button><button type="button" data-picture="0">放大翻看 ↗</button></div></div><p>点照片放大，左右滑动翻看。时间为计划到访时间，光线、潮位和海况以当天为准。</p><div id="sclinks" class="sdates"></div></div><div id="journey" class="days"></div><div class="scfoot"><button id="scback" type="button" hidden>展开六天时间表</button><a href="#photos">回到第一天 ↑</a></div><details class="scsource"><summary>查看实景照片作者与许可</summary><p>照片来自 Wikimedia Commons。缩略图按版面居中或局部显示，点开可查看完整画面。各照片沿用来源页列出的许可。</p><ol id="credits"></ol></details>
 <div class="alert">若 13 日返程有明显停航风险，出发前调整岛上住宿和船票，改留本岛。若已在岛上，按港方通知改最早可行船班并联系酒店和航空公司。雨天不走湿滑的下崖台阶。 <a href="https://maritim.bmkg.go.id/">查海况</a></div>
 <h2 id="stays">五晚住哪里</h2>
 <p>携程 2026 年 12 月 25 日查询，2 位成人、1 间，按含税每晚均价计算。只改房型会更新住宿、总价和分享链接。确认页请复核日期和床型。</p>
@@ -88,6 +159,79 @@ time{color:#96602f;font-weight:700;font-size:17px}time small{display:block;font-
 <details><summary>车船与活动价格依据</summary><div id="refs" class="src"></div><p>携程公开起价不代表选定日期的结算价。2 月 11、12 日去程及 13 日回程均查到相应班次挂牌，未锁位。两次体验潜按当地店含接送报价估算。岛上用车、车程和观景费均为预留。</p></details></section>
 <footer>仅供行程比较，未代订。　<a href="https://benxuchn.github.io/bali-trip-guide/?plan=C#recommended">查看此前的三套路线</a></footer>
 </main>
+<dialog class="scdialog" id="scdetail" aria-labelledby="scname"><div class="scbar"><b id="sctime"></b><button type="button" id="scclose" autofocus>关闭 ×</button></div><img id="scfull" class="scfull" alt=""><div class="sclabel" aria-live="polite"><b id="scname"></b><p id="scdesc"></p><div class="scby" id="scauthor"></div></div><div class="sctools"><button type="button" id="scprev">← 上一张</button><span id="scnum"></span><button type="button" id="scnext">下一张 →</button></div></dialog><script>(()=>{
+const meta={"tirta":{"n":"蒂尔塔冈加水宫","v":"踏石穿过鱼池，看水中雕像。","d":"水宫池面上的圆形踏石和雕像","long":"从池边看一排排踏石延伸到水中。抵达太晚就直接去艾湄湾，不压缩休息时间。","pos":"50% 50%","a":"Anandajoti","s":"https://commons.wikimedia.org/wiki/File:061_The_Pond_with_Stepping_Stones,_Karagasem_Palaces,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/tirta.jpg"},"sunset":{"n":"艾湄湾日落","v":"在海湾上方等晚霞，边吃边看海。","d":"从杰梅卢克湾远望夕阳、火山和渔船","long":"Sunset Point 安排在第一晚。照片是杰梅卢克湾一带实拍，餐厅座位视角会有差别。云层也可能遮住火山。","pos":"50% 38%","a":"Riza Nugraha from Utrecht, The Netherlands","s":"https://commons.wikimedia.org/wiki/File:Sunset_Sonata_-_Flickr_-_%5Eriza.jpg","l":"https://creativecommons.org/licenses/by/2.0","c":"CC BY 2.0","f":"images/scenes/sunset.jpg"},"jemeluk":{"n":"杰梅卢克湾","v":"从岸边看海湾和珊瑚礁。","d":"艾湄湾杰梅卢克海湾和渔船","long":"体验潜通常从这一带开始。08:00 是接人时间，要先听讲解和练习，再由教练决定当天潜点。","pos":"50% 50%","a":"Dennis Sylvester Hurd","s":"https://commons.wikimedia.org/wiki/File:Found_Location_(45726989375).jpg","l":"https://creativecommons.org/publicdomain/zero/1.0/deed.en","c":"CC0","f":"images/scenes/jemeluk.jpg"},"reef":{"n":"体验潜水","v":"在海葵间找小丑鱼。","d":"杰梅卢克湾附近海葵中的小丑鱼","long":"这是杰梅卢克湾附近的水下实拍。能见度和遇到的鱼群随当天海况而变，第二潜地点听从教练安排。","pos":"50% 50%","a":"Bernard DUPONT","s":"https://commons.wikimedia.org/wiki/File:Amphiprion_clarkii_428504404.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/reef.jpg"},"lipah":{"n":"利帕海滩","v":"潜水后沿海散步，休息看海。","d":"利帕湾附近暮色中的渔船和火山","long":"Lipah 一带的海岸暮色。下午回酒店后可以沿海边散步，不必再赶一趟车。","pos":"50% 50%","a":"Arnas Goldberg","s":"https://commons.wikimedia.org/wiki/File:Last_Light_(133657895).jpeg","l":"https://creativecommons.org/licenses/by/3.0","c":"CC BY 3.0","f":"images/scenes/lipah.jpg"},"salt":{"n":"库桑巴海盐作坊","v":"看盐农挑海水、黑沙滩制盐。","d":"库桑巴盐农在黑沙滩挑海水","long":"库桑巴换船前的备选。只有时间充裕才和蝙蝠洞寺二选一，制盐要看天气和当天作业情况。","pos":"50% 50%","a":"Wiaskara","s":"https://commons.wikimedia.org/wiki/File:Salt_maker.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/salt.jpg"},"goa":{"n":"蝙蝠洞寺","v":"看寺院石门和洞口祭坛。","d":"果阿拉瓦寺的石阶、雕刻和门楼","long":"与海盐作坊二选一。照片展示寺院外部，参观时只走允许进入的区域，换船时间优先。","pos":"50% 50%","a":"Jorge Láscar from Melbourne, Australia","s":"https://commons.wikimedia.org/wiki/File:Goa_Lawah_Temple_(16850504407).jpg","l":"https://creativecommons.org/licenses/by/2.0","c":"CC BY 2.0","f":"images/scenes/goa.jpg"},"islets":{"n":"千岛观景点","v":"从高处看礁石和小岛。","d":"佩尼达东岸观景区俯瞰礁岛","long":"入住佩尼达东岸后，步行去看层叠的礁岛和海岸。千岛观景点和树屋安排在同一次散步中。","pos":"50% 50%","a":"Deaamannda","s":"https://commons.wikimedia.org/wiki/File:Nusa_Penida_Island.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/islets.jpg"},"rumah":{"n":"悬崖树屋","v":"拍木屋和海中礁石同框。","d":"佩尼达东岸的悬崖木屋与海中礁石","long":"Rumah Pohon 是观景拍照点，当晚住 The Raja Lima。这里计划看外景，入屋或付费机位不在预算内。","pos":"50% 44%","a":"Dini Rosyadah Tridya","s":"https://commons.wikimedia.org/wiki/File:Amazing_Tree_House_at_Nusa_Penida.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/rumah.jpg"},"diamond":{"n":"钻石沙滩","v":"从崖顶看白沙和尖形礁石。","d":"佩尼达钻石沙滩的白色岩壁和尖形礁石","long":"在酒店等日出，天亮后到钻石沙滩崖顶。这里看完就回去吃早餐，行程不含下崖。","pos":"50% 43%","a":"MartinThoma","s":"https://commons.wikimedia.org/wiki/File:Diamond_Beach,_Nusa_Penida.jpg","l":"https://creativecommons.org/publicdomain/zero/1.0/deed.en","c":"CC0","f":"images/scenes/diamond.jpg"},"kelingking":{"n":"精灵坠崖","v":"在崖顶看恐龙背形状的海岬。","d":"精灵坠崖的绿色岬角和白沙海湾","long":"在开放的崖顶观景区看恐龙湾全景，给拍照留约一小时。只看崖顶，不下到海滩。","pos":"50% 46%","a":"Chainwit.","s":"https://commons.wikimedia.org/wiki/File:Kelingking_Beach_(T-Rex_Bay)_of_Nusa_Penida,_Bali_(2025)_-_img_07.jpg","l":"https://creativecommons.org/licenses/by/4.0","c":"CC BY 4.0","f":"images/scenes/kelingking.jpg"},"broken":{"n":"破碎海滩","v":"沿崖顶看天然石桥和海湾。","d":"破碎海滩天然石拱与碧蓝海湾","long":"沿开放步道换个角度看海水穿过石拱。推荐版下一站天使浴池可以从这里步行过去。","pos":"50% 55%","a":"Aaron Rentfrew","s":"https://commons.wikimedia.org/wiki/File:Broken_Beach.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/broken.jpg"},"angel":{"n":"天使浴池","v":"从护栏内俯瞰天然潮池。","d":"天使浴池两侧的岩壁和通向外海的潮池","long":"从破碎海滩步行约 5–10 分钟。潮位会改变景色。站在开放护栏内远观，不下水，不走到岩沿。浪大或封闭就跳过。","pos":"50% 50%","a":"Sasuke shinozawa","s":"https://commons.wikimedia.org/wiki/File:Angel-billabong.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/angel.jpg"},"port":{"n":"沙努尔港","v":"快船靠岸，回巴厘岛本岛。","d":"巴厘岛沙努尔港的候船建筑","long":"从佩尼达西北的 Banjar Nyuh 上船，照片是抵达端的沙努尔港。离船后乘车去海边酒店。","pos":"50% 50%","a":"JyotiPN","s":"https://commons.wikimedia.org/wiki/File:Sanur_Port.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/port.jpg"},"sanur":{"n":"沙努尔海滨","v":"沿海边散步，看看暮色和渔船。","d":"傍晚的沙努尔海岸和渔船剪影","long":"入住酒店后沿海滨步道向北走，先认一下第二天去卡朗海滩的入口。照片为沙努尔海岸实景。","pos":"50% 50%","a":"WMWis","s":"https://commons.wikimedia.org/wiki/File:Pantai_Sanur,_Bali,_Indonesia.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/sanur.jpg"},"karang":{"n":"卡朗海滩","v":"从岸边找凉亭的剪影。","d":"卡朗海滩清晨的凉亭剪影与礁盘","long":"从酒店沿海向北走，早点到岸边等天亮。涨退潮会改变露出的沙洲面积，不用走到礁石上。","pos":"50% 50%","a":"Liang SK from Taipei, Taiwan","s":"https://commons.wikimedia.org/wiki/File:Sunrise_of_Bali_in_front_of_a_beach_1_(41046444475).jpg","l":"https://creativecommons.org/licenses/by-sa/2.0","c":"CC BY-SA 2.0","f":"images/scenes/karang.jpg"},"dawn":{"n":"双亭日出","v":"等太阳从海平面升起。","d":"卡朗海滩日出和远处双亭所在的沙洲","long":"预计日出约 06:21。拍完沿原路回酒店吃早餐。能否看到双亭浮在水上的景象取决于潮位、云量和拍摄角度。","pos":"50% 54%","a":"Pilarbini","s":"https://commons.wikimedia.org/wiki/File:Sun_rise_at_Pantai_Karang.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/dawn.jpg"},"atuh":{"n":"阿图海滩","v":"从岬角另一侧看岩柱和海湾。","d":"阿图海滩近岸的岩柱与海湾","long":"这是东岸连住版中的备选点，回酒店晚或下雨就休息。","pos":"50% 50%","a":"Hendrojkson","s":"https://commons.wikimedia.org/wiki/File:Atuh_Beach,_Nusa_Penida_Bali.jpg","l":"https://creativecommons.org/licenses/by-sa/4.0","c":"CC BY-SA 4.0","f":"images/scenes/atuh.jpg"}},lists={"split":{"9":[["tirta","14:30","看时间"],["sunset","17:40","晚餐"]],"10":[["jemeluk","08:00 接人","看海况"],["reef","上午","体验潜"],["lipah","16:30","散步"]],"11":[["salt","11:30","二选一 A"],["goa","11:30","二选一 B"],["islets","16:15","看时间"],["rumah","随后","看时间"]],"12":[["diamond","日出后","东岸"],["kelingking","09:45","必去"],["broken","11:30","必去"],["angel","12:15","只远观"]],"13":[["port","13:45","回本岛"],["sanur","17:00","散步"]],"14":[["karang","06:10","到岸边"],["dawn","约 06:21","日出"]]},"same":{"9":[["tirta","14:30","看时间"],["lipah","16:30","入住后"]],"10":[["jemeluk","08:00 接人","看海况"],["reef","上午","体验潜"],["lipah","17:00","散步"]],"11":[["islets","16:15","看时间"],["rumah","随后","看时间"]],"12":[["kelingking","08:30","必去"],["broken","10:15","必去"],["atuh","16:00","备选"]],"13":[["diamond","日出后","东岸"],["port","13:45","回本岛"],["sanur","傍晚","散步"]],"14":[["sanur","08:00","早餐散步"]]},"three":{"9":[["tirta","14:30","看时间"],["lipah","16:30","入住后"]],"10":[["jemeluk","08:00 接人","看海况"],["reef","上午","体验潜"],["lipah","17:00","散步"]],"11":[["lipah","上午","机动"],["reef","如需补潜","看海况"]],"12":[["islets","16:15","看时间"],["rumah","随后","看时间"]],"13":[["diamond","日出后","东岸"],["port","13:45","回本岛"],["sanur","傍晚","散步"]],"14":[["sanur","08:00","早餐散步"]]}},byId=k=>document.getElementById(k);
+const box=byId('scdetail'),img=byId('scfull'),credits=byId('credits');
+const txt=value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+let active=[],cur=0,tx,ty;
+function credit(k){
+ const v=meta[k];
+ return '© '+txt(v.a)+'　·　<a href="'+txt(v.s)+'" rel="noopener" target="_blank">原图与署名</a>　·　<a href="'+txt(v.l)+'" target="_blank" rel="noopener">'+txt(v.c)+'</a>';
+}
+function mount(version){
+ active=[];
+ img.src=meta.tirta.f;
+ const order=lists[version],onMap=!!byId('six');
+ const dated=[];
+ for(let n=9;n<=14;n++){
+  const el=onMap?document.querySelectorAll('#six .oneday')[n-9]:document.querySelectorAll('#journey article')[n-9];
+  if(!el)continue;
+  const title=el.querySelector(onMap?'.dtitle':'h3');
+  if(!el.id) el.id='day'+n;
+  dated.push('<a href="#'+el.id+'">2/'+n+'</a>');
+  let html='';
+  for(let [k,t,badge] of order[n]){
+   const p=meta[k],i=active.push({k,n,t,badge})-1;
+   const kind=/备选|二选一|看时间|机动/.test(badge)?'warm':badge==='必去'?'must':'';
+   html+='<button type="button" class="sctile" data-picture="'+i+'" aria-label="放大查看 2月'+n+'日 '+txt(p.n)+'"><span class="picbox"><img loading="lazy" decoding="async" src="'+p.f+'" alt="'+txt(p.d)+'" style="object-position:'+p.pos+'"><em>'+txt(t)+'</em>'+(badge?'<i class="'+kind+'">'+txt(badge)+'</i>':'')+'</span><span class="scname">'+txt(p.n)+'</span><span class="scnote">'+txt(p.v)+'</span></button>';
+  }
+  title.insertAdjacentHTML('afterend','<div class="scgrid g'+order[n].length+'">'+html+'</div>');
+ }
+ byId('sctotal').textContent=active.length+' 张实景 · 按天看';
+ byId('sclinks').innerHTML=dated.join('');
+ credits.innerHTML=[...new Set(active.map(a=>a.k))].map(k=>'<li>'+txt(meta[k].n)+'　'+credit(k)+'</li>').join('');
+}
+function focusImg(idx){
+ cur=(idx+active.length)%active.length;
+ const item=active[cur],pic=meta[item.k];img.src=pic.f;img.alt=pic.d;
+ byId('sctime').textContent='2 月 '+item.n+' 日　·　'+item.t+(item.badge?'　'+item.badge:'');
+ byId('scname').textContent=pic.n;byId('scdesc').textContent=pic.long;
+ byId('scauthor').innerHTML=credit(item.k);
+ byId('scnum').textContent=(cur+1)+' / '+active.length;
+ if(!box.open)box.showModal();box.scrollTop=0;
+}
+document.addEventListener('click',ev=>{
+ const trigger=ev.target.closest('button[data-picture]');
+ if(trigger)focusImg(+trigger.dataset.picture);
+});
+byId('scclose').onclick=()=>box.close();
+byId('scprev').onclick=()=>focusImg(cur-1);byId('scnext').onclick=()=>focusImg(cur+1);
+box.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();focusImg(cur+(e.key==='ArrowRight'?1:-1))}});
+box.addEventListener('click',e=>{if(e.target===box){const r=box.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close()}});
+img.addEventListener('touchstart',e=>{tx=e.touches.length===1?e.touches[0].clientX:null;ty=e.touches[0].clientY},{passive:true});
+img.addEventListener('touchend',e=>{if(tx==null||e.touches.length)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.5)focusImg(cur+(dx<0?1:-1));tx=null},{passive:true});
+window.showDayPhotos=mount;
+if(byId('six'))mount('split');
+})();
+(()=>{
+ const root=document.documentElement, mode=document.getElementById('scmode'), foot=document.getElementById('scback');
+ function setView(only,save){
+   root.classList.toggle('justPics',only);
+   mode.setAttribute('aria-pressed',String(only));
+   mode.textContent=only?'展开时间表':'只看图';
+   foot.hidden=!only;
+   if(save){
+    const uri=new URL(location.href);
+    if(only)uri.searchParams.set('view','photos');else uri.searchParams.delete('view');
+    uri.hash='photos';try{history.replaceState(null,'',uri)}catch{}
+    document.getElementById('photos').scrollIntoView({block:'start'});
+   }
+ }
+ mode.onclick=()=>setView(!root.classList.contains('justPics'),true);
+ foot.onclick=()=>setView(false,true);
+ setView(new URLSearchParams(location.search).get('view')==='photos',false);
+})();
+</script>
 <script>
 const id=s=>document.getElementById(s),price=v=>'¥'+Math.round(v).toLocaleString('zh-CN'),ref=["", "", "", "https://www.amedwhitesanddivers.com/contact-us/", "https://amedtourbali.com/transport-taxi-service/", "", "", "https://www.dreamsadventurepenida.com/nusa-penida-taxi-transfer/", "https://sanurharbour.com/taxi-service/", "https://car.ctrip.com/airport-transfers/landing", "https://www.therajalima.com/", "", "", "https://maps.app.goo.gl/qpuYHU3Bezr8SzMu9", "https://maps.app.goo.gl/s3Tdc4exb3s6A6xv6", "", "https://www.amedwhitesanddivers.com/courses/introduction-into-diving/", "https://www.baliexoticislandtour.com/airport-transfer/", "https://www.ticketboat.id/en/search_boat?type=oneway&origin=Kusamba&destination=Nusa+Penida&destination_harbor=Sampalan&departDate=12+Feb+2027&returnDate=", "https://www.ticketboat.id/en/search_boat?type=oneway&origin=Banjar+Nyuh&destination=Bali&destination_harbor=Sanur&departDate=13+Feb+2027&returnDate=", "", "https://huodong.ctrip.com/ottd-activity/dest/t96490642.html", "https://huodong.ctrip.com/ottd-activity/dest/t88007334.html", "https://huodong.ctrip.com/ottd-activity/dest/t48998896.html", "https://huodong.ctrip.com/ottd-activity/dest/t102376929.html", "https://huodong.ctrip.com/ottd-activity/dest/t68981074.html", "https://huodong.ctrip.com/ottd-activity/dest/t116472424.html", "https://www.ticketboat.id/en/search_boat?type=oneway&origin=Kusamba&destination=Nusa+Penida&destination_harbor=Sampalan&departDate=11+Feb+2027&returnDate="];
 const params=new URLSearchParams(location.search);
@@ -207,12 +351,12 @@ function init(which,opt=0,manual=[],move=false){
  fields[9][1]=moving?'精灵坠崖、破碎海滩与天使浴池联票，两项各 2 人 × 2.5 万，共 10 万。':'每处每人 2.5 万，共 10 万。';
  fields[7][1]=three?'含一天浮潜装备 20 万，若改补潜可填 0':'未另安排浮潜。需要可填租具、摄影等金额';
  id('rows').innerHTML=fields.slice(0,three?8:moving?12:10).map(([title,note],i)=>'<div class="row"><div>'+title+'<small>'+note+'</small></div>'+(i?'<input type="number" aria-label="'+title+'" min="0" max="99999" step="1" inputmode="numeric" id="x'+i+'">':'<b id="hotelSum"></b>')+'</div>').join('');
- timeline();stay();
+ timeline();showDayPhotos(moving?'split':three?'three':'same');stay();
  for(let i=1;i<values.length;i++){let item=id('x'+i);item.placeholder=values[i];item.value=extras[i]??'';item.oninput=()=>{extras[i]=item.value!==''&&item.validity.valid?+item.value:null;tally()}}
 }
 id('choice').onchange=stay;id('move').onclick=()=>{if(!moving)init(false,0,[],true)};id('two').onclick=()=>{if(three||moving)init(false)};id('three').onclick=()=>{if(!three)init(true)};id('reset').onclick=()=>init(three,+id('choice').value,[],moving);
 id('journey').addEventListener('click',async ev=>{if(ev.target.id!=='copyAsk')return;try{await navigator.clipboard.writeText(id('asktext').textContent);ev.target.textContent='已复制'}catch{ev.target.textContent='请长按上方文字复制'}});
 id('refs').innerHTML=[['携程岛内包车',ref[26]],['绿竹别墅位置','https://www.penidabambugreenvillas.com/en/location'],['西北部送港','https://waitrav.com/category/transportation/hotel-banjar-nyuh-port'],['西线景点','https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/kelingking-beach-a-marvelous-wonder-in-the-southwest-of-nusa-penida'],['跨岛车程参考','https://nusapenida.tours/guides/nusa-penida-scooter-rental-and-road-safety/'],['接机与水宫加停','https://ameddriver.com/airport-transfer.html'],['水宫开放与收费','https://tamantirtagangga.com/en/fees/'],['库桑巴专车',ref[4]],['岛上专车',ref[7]],['沙努尔接车',ref[8]],['送机',ref[17]],['体验潜',ref[16]],['旅游费','https://lovebali.baliprov.go.id/'],['佩尼达收费','https://ppid.klungkungkab.go.id/pemerintah-kabupaten-klungkung-resmi-memberlakukan-retribusi-pariwisata-mulai-1-september-2026/']].map(a=>link(...a)).join('');
-id('share').onclick=async()=>{const u=new URL('https://benxuchn.github.io/bali-trip-guide/east.html');u.searchParams.set('n',three?3:2);if(!three)u.searchParams.set('west','1');if(moving)u.searchParams.set('stay','split');u.searchParams.set('room',id('choice').value);extras.forEach((v,i)=>{if(v!=null)u.searchParams.set('x'+i,v)});try{await navigator.clipboard.writeText(u.href);id('copied').textContent='链接已复制，包含当前住法、房型和填写的预算。'}catch{id('copied').textContent=u.href}};
+id('share').onclick=async()=>{const u=new URL('https://benxuchn.github.io/bali-trip-guide/east.html');u.searchParams.set('n',three?3:2);if(!three)u.searchParams.set('west','1');if(moving)u.searchParams.set('stay','split');u.searchParams.set('room',id('choice').value);if(document.documentElement.classList.contains('justPics')){u.searchParams.set('view','photos');u.hash='photos'}extras.forEach((v,i)=>{if(v!=null)u.searchParams.set('x'+i,v)});try{await navigator.clipboard.writeText(u.href);id('copied').textContent='链接已复制，包含当前住法、房型和填写的预算。'}catch{id('copied').textContent=u.href}};
 init(three,/^[0-4]$/.test(params.get('room'))?+params.get('room'):0,fields.map((f,i)=>i&&(!three||i<8)&&/^\d{1,5}$/.test(params.get('x'+i))?+params.get('x'+i):null),moving)
 </script></html>
